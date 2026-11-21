@@ -16,14 +16,18 @@
 | Day 6 | Reverse Integer | Math & Geometry | Medium | Completed |
 | Day 6 | Missing Number | Arrays & Hashing | Easy | Completed |
 | Day 6 | Find X in Sorted Array | Searching | Easy | Completed |
+| Day 7 | Merge Sorted Array | Two Pointers | Easy | Working Approach Completed |
+| Day 7 | Two Sum II – Input Array Is Sorted | Two Pointers | Medium | Completed |
 
-## Statistics
 
-- **Total Problems Practised:** 12
-- **Easy:** 6
-- **Medium:** 6
+## Updated Statistics
+
+- **Total Problems Practised:** 14
+- **Easy:** 7
+- **Medium:** 7
 - **Hard:** 0
-- **Topics Covered:** Arrays & Hashing, Two Pointers, Math & Geometry, Searching
+
+**Topics Covered:** Arrays & Hashing, Two Pointers, Math & Geometry, Searching
 
 ## Key Learnings
 
@@ -100,6 +104,20 @@
 - Understanding the difference between linear search O(n) and binary search O(log n).
 - Recognizing how sorted arrays can help optimize searching.
 
+### Day 7 – Merge Sorted Array & Two Sum II
+
+- Using nested loops to attempt array merging.
+- Understanding why zero cannot always be treated as an empty placeholder.
+- Using slice assignment to insert elements into an array.
+- Understanding in-place sorting using `sort()`.
+- Recognizing the difference between a working approach and an optimal approach.
+- Using two pointers to solve problems involving sorted arrays.
+- Moving the left pointer when the current sum is smaller than the target.
+- Moving the right pointer when the current sum is greater than the target.
+- Understanding 1-based indexing in Two Sum II.
+- Achieving O(n) time and O(1) auxiliary space using two pointers in Two Sum II.
+- Next step: Implement the optimal three-pointer approach for Merge Sorted Array.
+  
 ## Next Goal
 
 - Continue practising Arrays & Hashing.
@@ -110,7 +128,17 @@
 - Practice explaining time and space complexity during interviews.
 - Learn Binary Search and optimize Find X in Sorted Array.
 - Continue with the remaining NeetCode 150 problems.
+- Implement the three-pointer approach for Merge Sorted Array.
+- Practise more Two Pointers problems.
 
 ---
 
-**Current Progress: 12 / 150 Problems**
+
+
+
+## Overall Progress
+
+**Current Progress: 14 / 150 Problems (9.33%)**
+
+
+
