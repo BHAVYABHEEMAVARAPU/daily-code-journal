@@ -18,16 +18,17 @@
 | Day 6 | Find X in Sorted Array | Searching | Easy | Completed |
 | Day 7 | Merge Sorted Array | Two Pointers | Easy | Working Approach Completed |
 | Day 7 | Two Sum II – Input Array Is Sorted | Two Pointers | Medium | Completed |
-
+| Day 8 | Count Dominant Elements | Arrays | Easy | Completed – Contest |
+| Day 8 | Container With Most Water | Two Pointers | Medium | Completed |
 
 ## Updated Statistics
 
-- **Total Problems Practised:** 14
-- **Easy:** 7
-- **Medium:** 7
+- **Total Problems Practised:** 16
+- **Easy:** 8
+- **Medium:** 8
 - **Hard:** 0
 
-**Topics Covered:** Arrays & Hashing, Two Pointers, Math & Geometry, Searching
+**Topics Covered:** Arrays & Hashing, Two Pointers, Math & Geometry, Searching, Arrays.
 
 ## Key Learnings
 
@@ -105,7 +106,6 @@
 - Recognizing how sorted arrays can help optimize searching.
 
 ### Day 7 – Merge Sorted Array & Two Sum II
-
 - Using nested loops to attempt array merging.
 - Understanding why zero cannot always be treated as an empty placeholder.
 - Using slice assignment to insert elements into an array.
@@ -117,7 +117,21 @@
 - Understanding 1-based indexing in Two Sum II.
 - Achieving O(n) time and O(1) auxiliary space using two pointers in Two Sum II.
 - Next step: Implement the optimal three-pointer approach for Merge Sorted Array.
-  
+
+### Day 8 – Contest & Two Pointers
+- Participating in a LeetCode Weekly Contest.
+- Understanding the concept of dominant elements based on the average of immediate neighbors.
+- Handling boundary elements that have only one immediate neighbor.
+- Recognizing that a single element with no neighbors is considered dominant.
+- Applying two pointers to solve Container With Most Water.
+- Calculating container width using `r - l`.
+- Using the minimum of two heights to determine the water level.
+- Calculating area using `width × height`.
+- Updating the maximum area using `max()`.
+- Understanding why the pointer at the shorter line should move.
+- Reducing the brute-force O(n²) approach to O(n) time.
+- Achieving O(1) auxiliary space using two pointers.
+
 ## Next Goal
 
 - Continue practising Arrays & Hashing.
@@ -127,18 +141,15 @@
 - Solve Product of Array Except Self without division.
 - Practice explaining time and space complexity during interviews.
 - Learn Binary Search and optimize Find X in Sorted Array.
-- Continue with the remaining NeetCode 150 problems.
 - Implement the three-pointer approach for Merge Sorted Array.
 - Practise more Two Pointers problems.
+- Solve Trapping Rain Water using an optimized approach.
+- Continue participating in LeetCode contests to improve problem-solving skills.
 
 ---
 
-
-
-
 ## Overall Progress
 
-**Current Progress: 14 / 150 Problems (9.33%)**
-
-
+- **Current Progress: 16 / 150 Problems**
+- **Completion: 10.67%**
 
