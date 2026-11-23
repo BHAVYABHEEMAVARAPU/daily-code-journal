@@ -20,15 +20,16 @@
 | Day 7 | Two Sum II – Input Array Is Sorted | Two Pointers | Medium | Completed |
 | Day 8 | Count Dominant Elements | Arrays | Easy | Completed – Contest |
 | Day 8 | Container With Most Water | Two Pointers | Medium | Completed |
+| Day 9 | Median of Two Sorted Arrays | Arrays & Sorting | Hard | Initial Approach Completed – Sorting |
 
 ## Updated Statistics
 
-- **Total Problems Practised:** 16
+- **Total Problems Practised:** 17
 - **Easy:** 8
 - **Medium:** 8
-- **Hard:** 0
+- **Hard:** 1
 
-**Topics Covered:** Arrays & Hashing, Two Pointers, Math & Geometry, Searching, Arrays.
+**Topics Covered:** Arrays & Hashing, Two Pointers, Math & Geometry, Searching, Arrays, Sorting.
 
 ## Key Learnings
 
@@ -132,6 +133,19 @@
 - Reducing the brute-force O(n²) approach to O(n) time.
 - Achieving O(1) auxiliary space using two pointers.
 
+### Day 9 – Median of Two Sorted Arrays
+- Combining two arrays using concatenation.
+- Using `sorted()` to arrange the combined elements.
+- Understanding how to find the median of an odd-length array.
+- Finding the two middle elements in an even-length array.
+- Calculating the average of the two middle elements.
+- Understanding integer division and floating-point division.
+- Recognizing the difference between a correct initial approach and an optimal solution.
+- Understanding the sorting-based time complexity: O((m+n) log(m+n)).
+- Understanding the auxiliary space complexity: O(m+n).
+- Learning that the expected optimal approach uses binary search on partitions.
+- Next step: Implement the binary-search solution with O(log(min(m,n))) time complexity.
+
 ## Next Goal
 
 - Continue practising Arrays & Hashing.
@@ -144,12 +158,12 @@
 - Implement the three-pointer approach for Merge Sorted Array.
 - Practise more Two Pointers problems.
 - Solve Trapping Rain Water using an optimized approach.
+- Revisit Median of Two Sorted Arrays and implement the binary-search partition approach.
 - Continue participating in LeetCode contests to improve problem-solving skills.
 
 ---
 
 ## Overall Progress
 
-- **Current Progress: 16 / 150 Problems**
-- **Completion: 10.67%**
-
+- **Current Progress: 17 / 150 Problems**
+- **Completion: 11.33%**
