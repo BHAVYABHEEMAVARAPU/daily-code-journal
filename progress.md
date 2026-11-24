@@ -21,15 +21,19 @@
 | Day 8 | Count Dominant Elements | Arrays | Easy | Completed – Contest |
 | Day 8 | Container With Most Water | Two Pointers | Medium | Completed |
 | Day 9 | Median of Two Sorted Arrays | Arrays & Sorting | Hard | Initial Approach Completed – Sorting |
+| Day 10 | Search Insert Position | Binary Search | Easy | Initial Approach Completed – Linear Search |
+| Day 10 | First and Last Occurrence | Binary Search / Arrays | Medium | Initial Approach Completed – Two Pointers |
+| Day 10 | Search in Rotated Sorted Array I | Binary Search / Arrays | Medium | Initial Approach Completed – Linear Search |
+| Day 10 | Binary Search | Binary Search | Easy | Completed – Iterative Approach |
 
 ## Updated Statistics
 
-- **Total Problems Practised:** 17
-- **Easy:** 8
-- **Medium:** 8
+- **Total Problems Practised:** 21
+- **Easy:** 10
+- **Medium:** 10
 - **Hard:** 1
 
-**Topics Covered:** Arrays & Hashing, Two Pointers, Math & Geometry, Searching, Arrays, Sorting.
+**Topics Covered:** Arrays & Hashing, Two Pointers, Math & Geometry, Searching, Arrays, Sorting, Binary Search.
 
 ## Key Learnings
 
@@ -55,7 +59,7 @@
 - Using list slicing to retrieve the top K elements.
 - Top K Frequent Elements time complexity: O(n + m log m).
 
-### Day 3
+### Day 3 – Product of Array Except Self
 - Using `math.prod()` to calculate the product of array elements.
 - Using `count()` to identify the number of zeros.
 - Handling arrays with no zeros, exactly one zero, and multiple zeros.
@@ -146,6 +150,41 @@
 - Learning that the expected optimal approach uses binary search on partitions.
 - Next step: Implement the binary-search solution with O(log(min(m,n))) time complexity.
 
+### Day 10 – Binary Search Practice
+
+**Search Insert Position**
+- Using linear search to find an element's position.
+- Understanding the condition `nums[i] >= target`.
+- Finding the correct insertion index while maintaining sorted order.
+- Handling cases where the target is smaller than all elements or greater than all elements.
+- Returning `len(nums)` when the target belongs at the end.
+- Understanding linear search O(n) versus binary search O(log n).
+
+**First and Last Occurrence**
+- Using two pointers to search from both ends of a sorted array.
+- Finding the first and last occurrence of a target.
+- Moving the left pointer when the current element is smaller than the target.
+- Moving the right pointer when the current element is greater than or equal to the target.
+- Returning `[-1, -1]` when the target is not found.
+- Understanding how two binary searches can optimize the solution.
+
+**Search in Rotated Sorted Array I**
+- Implementing linear search in a rotated sorted array.
+- Traversing the array using a `for` loop.
+- Returning the target's index when found.
+- Returning `-1` when the target is absent.
+- Understanding that modified binary search can exploit the sorted portions of a rotated array.
+
+**Binary Search**
+- Understanding the divide-and-conquer approach.
+- Initializing low and high pointers.
+- Calculating the middle index using `(l + h) // 2`.
+- Comparing the middle element with the target.
+- Eliminating half of the search space in every iteration.
+- Updating the left and right boundaries based on comparisons.
+- Achieving O(log n) time complexity.
+- Achieving O(1) auxiliary space using iterative binary search.
+
 ## Next Goal
 
 - Continue practising Arrays & Hashing.
@@ -155,6 +194,9 @@
 - Solve Product of Array Except Self without division.
 - Practice explaining time and space complexity during interviews.
 - Learn Binary Search and optimize Find X in Sorted Array.
+- Revisit Search Insert Position using binary search.
+- Optimize First and Last Occurrence using two binary searches.
+- Implement modified binary search for Search in Rotated Sorted Array.
 - Implement the three-pointer approach for Merge Sorted Array.
 - Practise more Two Pointers problems.
 - Solve Trapping Rain Water using an optimized approach.
@@ -165,5 +207,7 @@
 
 ## Overall Progress
 
-- **Current Progress: 17 / 150 Problems**
-- **Completion: 11.33%**
+- **Current Progress: 21 / 150 Problems**
+- **Completion: 14%**
+- **Remaining Problems: 129**
+
