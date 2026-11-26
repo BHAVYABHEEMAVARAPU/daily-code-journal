@@ -5,13 +5,13 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 22 |
-| Problems Remaining | 128 |
-| Overall Progress | 14.67% |
+| Problems Practised | 23 |
+| Problems Remaining | 127 |
+| Overall Progress | 15.33% |
 | Easy Problems | 10 |
-| Medium Problems | 11 |
+| Medium Problems | 12 |
 | Hard Problems | 1 |
-| Days Completed | 11 |
+| Days Completed | 12 |
 
 ## 📅 Daily Progress
 
@@ -39,6 +39,7 @@
 | Day 10 | Search in Rotated Sorted Array I | Binary Search / Arrays | Medium | Initial Approach Completed – Linear Search |
 | Day 10 | Binary Search | Binary Search | Easy | Completed – Iterative Binary Search |
 | Day 11 | Search a 2D Matrix | Arrays / Matrix / Binary Search | Medium | Initial Approach Completed – Brute Force |
+| Day 12 | Find Peak Element | Arrays / Binary Search | Medium | Initial Approach Completed – Linear Traversal |
 
 ---
 
@@ -214,6 +215,23 @@
 
 **Next Improvement:** Treat the matrix as a flattened sorted array and implement binary search.
 
+### Day 12 – Find Peak Element
+
+**Problem Practised:**
+- Find Peak Element
+
+**Key Learnings:**
+- Understanding what constitutes a peak element in an array.
+- Comparing an element with its adjacent elements.
+- Handling the first and last elements separately.
+- Using linear traversal to search for a peak.
+- Handling edge cases such as empty arrays and single-element arrays.
+- Returning the index as soon as a peak element is found.
+- Understanding O(n) time complexity and O(1) auxiliary space.
+- Recognizing that binary search can optimize this problem.
+
+**Next Improvement:** Implement binary search to find a peak element in O(log n) time.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -236,6 +254,7 @@
 - Optimize First and Last Occurrence using binary search.
 - Solve Search in Rotated Sorted Array using modified binary search.
 - Implement binary search for Search a 2D Matrix.
+- Optimize Find Peak Element using binary search.
 - Learn prefix and suffix products for Product of Array Except Self.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
@@ -245,13 +264,13 @@
 
 ## 📈 Progress Overview
 
-**22 / 150 problems completed or practised**
+**23 / 150 problems completed or practised**
 
 - Easy: 10
-- Medium: 11
+- Medium: 12
 - Hard: 1
 
-**Progress: 14.67%**
+**Progress: 15.33%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
