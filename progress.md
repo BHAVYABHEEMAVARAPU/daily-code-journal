@@ -5,13 +5,13 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 23 |
-| Problems Remaining | 127 |
-| Overall Progress | 15.33% |
-| Easy Problems | 10 |
+| Problems Practised | 24 |
+| Problems Remaining | 126 |
+| Overall Progress | 16% |
+| Easy Problems | 11 |
 | Medium Problems | 12 |
 | Hard Problems | 1 |
-| Days Completed | 12 |
+| Days Completed | 13 |
 
 ## 📅 Daily Progress
 
@@ -40,6 +40,7 @@
 | Day 10 | Binary Search | Binary Search | Easy | Completed – Iterative Binary Search |
 | Day 11 | Search a 2D Matrix | Arrays / Matrix / Binary Search | Medium | Initial Approach Completed – Brute Force |
 | Day 12 | Find Peak Element | Arrays / Binary Search | Medium | Initial Approach Completed – Linear Traversal |
+| Day 13 | Majority Element | Arrays & Hashing | Easy | Completed – Independently Implemented Using Hash Map |
 
 ---
 
@@ -232,6 +233,24 @@
 
 **Next Improvement:** Implement binary search to find a peak element in O(log n) time.
 
+### Day 13 – Majority Element
+
+**Problem Practised:**
+- Majority Element
+
+**Key Learnings:**
+- Understanding the concept of a majority element.
+- Identifying an element that appears more than n // 2 times.
+- Using Python dictionaries to store element frequencies.
+- Updating dictionary values using the `get()` method.
+- Traversing the array to calculate frequencies.
+- Iterating through dictionary keys to identify the majority element.
+- Applying integer division to calculate half the array length.
+- Understanding O(n) time complexity and O(n) auxiliary space.
+- Independently implementing a hash map-based frequency-counting solution.
+
+**Next Improvement:** Explore the Boyer-Moore Voting Algorithm to solve the problem using O(n) time and O(1) auxiliary space.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -239,6 +258,7 @@
 - Arrays
 - Hashing
 - Dictionaries and Sets
+- Frequency Counting
 - Strings
 - Sorting
 - Two Pointers
@@ -256,6 +276,7 @@
 - Implement binary search for Search a 2D Matrix.
 - Optimize Find Peak Element using binary search.
 - Learn prefix and suffix products for Product of Array Except Self.
+- Explore the Boyer-Moore Voting Algorithm for Majority Element.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -264,13 +285,13 @@
 
 ## 📈 Progress Overview
 
-**23 / 150 problems completed or practised**
+**24 / 150 problems completed or practised**
 
-- Easy: 10
+- Easy: 11
 - Medium: 12
 - Hard: 1
 
-**Progress: 15.33%**
+**Progress: 16%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
