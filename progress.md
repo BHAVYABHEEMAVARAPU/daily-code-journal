@@ -5,13 +5,13 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 24 |
-| Problems Remaining | 126 |
-| Overall Progress | 16% |
-| Easy Problems | 11 |
-| Medium Problems | 12 |
+| Problems Practised | 26 |
+| Problems Remaining | 124 |
+| Overall Progress | 17.33% |
+| Easy Problems | 12 |
+| Medium Problems | 13 |
 | Hard Problems | 1 |
-| Days Completed | 13 |
+| Days Completed | 14 |
 
 ## 📅 Daily Progress
 
@@ -41,6 +41,8 @@
 | Day 11 | Search a 2D Matrix | Arrays / Matrix / Binary Search | Medium | Initial Approach Completed – Brute Force |
 | Day 12 | Find Peak Element | Arrays / Binary Search | Medium | Initial Approach Completed – Linear Traversal |
 | Day 13 | Majority Element | Arrays & Hashing | Easy | Completed – Independently Implemented Using Hash Map |
+| Day 14 | Best Time to Buy and Sell Stock | Two Pointers / Arrays | Easy | Completed – Two Pointer Approach |
+| Day 14 | Find the Duplicate Number | Arrays & Hashing | Medium | Completed – Hash Map Frequency Counting |
 
 ---
 
@@ -251,6 +253,37 @@
 
 **Next Improvement:** Explore the Boyer-Moore Voting Algorithm to solve the problem using O(n) time and O(1) auxiliary space.
 
+### Day 14 – Two Pointers & Arrays / Hashing
+
+**Problems Practised:**
+- Best Time to Buy and Sell Stock
+- Find the Duplicate Number
+
+**Key Learnings:**
+
+**Best Time to Buy and Sell Stock:**
+- Understanding the relationship between buying and selling prices.
+- Using two pointers to track buying and selling days.
+- Maintaining the minimum buying price encountered so far.
+- Calculating the current profit using the difference between selling and buying prices.
+- Updating the maximum profit whenever a better opportunity is found.
+- Understanding why the buying day must occur before the selling day.
+- Recognizing how pointer movement helps solve the problem in a single traversal.
+- Achieving O(n) time complexity and O(1) auxiliary space.
+
+**Find the Duplicate Number:**
+- Understanding how to identify repeated elements in an array.
+- Using Python dictionaries to maintain element frequencies.
+- Updating frequency counts using the `get()` method.
+- Traversing the array to identify an element that appears more than once.
+- Understanding hash map-based frequency counting.
+- Achieving O(n) time complexity and O(n) auxiliary space.
+- Recognizing that Floyd's Tortoise and Hare algorithm can solve the problem with O(1) auxiliary space.
+
+**Next Improvements:**
+- Explore Floyd's Cycle Detection Algorithm for Find the Duplicate Number.
+- Practise recognizing when two-pointer techniques can simplify array problems.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -266,6 +299,7 @@
 - Searching
 - Binary Search
 - Matrix Traversal
+- Array Traversal and Optimization
 
 ## 🚀 Next Goals
 
@@ -277,6 +311,7 @@
 - Optimize Find Peak Element using binary search.
 - Learn prefix and suffix products for Product of Array Except Self.
 - Explore the Boyer-Moore Voting Algorithm for Majority Element.
+- Learn Floyd's Tortoise and Hare algorithm for Find the Duplicate Number.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -285,13 +320,13 @@
 
 ## 📈 Progress Overview
 
-**24 / 150 problems completed or practised**
+**26 / 150 problems completed or practised**
 
-- Easy: 11
-- Medium: 12
+- Easy: 12
+- Medium: 13
 - Hard: 1
 
-**Progress: 16%**
+**Progress: 17.33%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
