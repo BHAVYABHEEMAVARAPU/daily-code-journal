@@ -1,3 +1,4 @@
+
 # DSA Progress Tracker – November 2026
 
 ## 🎯 Overall Progress
@@ -5,13 +6,13 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 26 |
-| Problems Remaining | 124 |
-| Overall Progress | 17.33% |
+| Problems Practised | 27 |
+| Problems Remaining | 123 |
+| Overall Progress | 18.00% |
 | Easy Problems | 12 |
-| Medium Problems | 13 |
+| Medium Problems | 14 |
 | Hard Problems | 1 |
-| Days Completed | 14 |
+| Days Completed | 15 |
 
 ## 📅 Daily Progress
 
@@ -43,6 +44,7 @@
 | Day 13 | Majority Element | Arrays & Hashing | Easy | Completed – Independently Implemented Using Hash Map |
 | Day 14 | Best Time to Buy and Sell Stock | Two Pointers / Arrays | Easy | Completed – Two Pointer Approach |
 | Day 14 | Find the Duplicate Number | Arrays & Hashing | Medium | Completed – Hash Map Frequency Counting |
+| Day 15 | Find Minimum in Rotated Sorted Array | Binary Search | Medium | Completed – Modified Binary Search |
 
 ---
 
@@ -284,6 +286,23 @@
 - Explore Floyd's Cycle Detection Algorithm for Find the Duplicate Number.
 - Practise recognizing when two-pointer techniques can simplify array problems.
 
+### Day 15 – Binary Search
+
+**Problem Practised:**
+- Find Minimum in Rotated Sorted Array
+
+**Key Learnings:**
+- Understanding rotated sorted arrays.
+- Applying binary search to locate the minimum element.
+- Comparing the middle element with the rightmost element.
+- Identifying which half of the array contains the minimum.
+- Eliminating half of the search space in each iteration.
+- Updating the left and right pointers based on comparisons.
+- Understanding why the right pointer moves to `mid` instead of `mid - 1`.
+- Recognizing that the search ends when `l == r`.
+- Achieving O(log n) time complexity and O(1) auxiliary space.
+- Understanding modified binary search for rotated arrays.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -300,13 +319,15 @@
 - Binary Search
 - Matrix Traversal
 - Array Traversal and Optimization
+- Rotated Sorted Arrays
 
 ## 🚀 Next Goals
 
 - Continue practising Binary Search problems.
 - Implement optimized binary search for Search Insert Position.
 - Optimize First and Last Occurrence using binary search.
-- Solve Search in Rotated Sorted Array using modified binary search.
+- Optimize Search in Rotated Sorted Array using modified binary search.
+- Practise more rotated-array binary search problems.
 - Implement binary search for Search a 2D Matrix.
 - Optimize Find Peak Element using binary search.
 - Learn prefix and suffix products for Product of Array Except Self.
@@ -320,13 +341,13 @@
 
 ## 📈 Progress Overview
 
-**26 / 150 problems completed or practised**
+**27 / 150 problems completed or practised**
 
 - Easy: 12
-- Medium: 13
+- Medium: 14
 - Hard: 1
 
-**Progress: 17.33%**
+**Progress: 18.00%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
