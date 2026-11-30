@@ -6,13 +6,13 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 27 |
-| Problems Remaining | 123 |
-| Overall Progress | 18.00% |
-| Easy Problems | 12 |
+| Problems Practised | 28 |
+| Problems Remaining | 122 |
+| Overall Progress | 18.67% |
+| Easy Problems | 13 |
 | Medium Problems | 14 |
 | Hard Problems | 1 |
-| Days Completed | 15 |
+| Days Completed | 16 |
 
 ## 📅 Daily Progress
 
@@ -45,6 +45,7 @@
 | Day 14 | Best Time to Buy and Sell Stock | Two Pointers / Arrays | Easy | Completed – Two Pointer Approach |
 | Day 14 | Find the Duplicate Number | Arrays & Hashing | Medium | Completed – Hash Map Frequency Counting |
 | Day 15 | Find Minimum in Rotated Sorted Array | Binary Search | Medium | Completed – Modified Binary Search |
+| Day 16 | Climbing Stairs | Dynamic Programming | Easy | Completed – Bottom-Up DP (Tabulation) |
 
 ---
 
@@ -303,6 +304,24 @@
 - Achieving O(log n) time complexity and O(1) auxiliary space.
 - Understanding modified binary search for rotated arrays.
 
+### Day 16 – Dynamic Programming
+
+**Problem Practised:**
+- Climbing Stairs
+
+**Key Learnings:**
+- Understanding the fundamentals of Dynamic Programming.
+- Identifying overlapping subproblems.
+- Understanding how the number of ways to reach a step depends on the previous two steps.
+- Deriving the recurrence relation: `dp[i] = dp[i-1] + dp[i-2]`.
+- Implementing Bottom-Up Dynamic Programming using tabulation.
+- Initializing base cases using `dp[0] = 1` and `dp[1] = 1`.
+- Storing previously calculated results to avoid repeated computations.
+- Understanding O(n) time complexity and O(n) auxiliary space.
+- Recognizing the connection between Climbing Stairs and the Fibonacci sequence.
+
+**Next Improvement:** Optimize the solution to O(1) auxiliary space using two variables instead of a DP array.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -320,6 +339,7 @@
 - Matrix Traversal
 - Array Traversal and Optimization
 - Rotated Sorted Arrays
+- Dynamic Programming
 
 ## 🚀 Next Goals
 
@@ -333,6 +353,8 @@
 - Learn prefix and suffix products for Product of Array Except Self.
 - Explore the Boyer-Moore Voting Algorithm for Majority Element.
 - Learn Floyd's Tortoise and Hare algorithm for Find the Duplicate Number.
+- Practise Dynamic Programming problems and identify recurrence relations.
+- Optimize Climbing Stairs using O(1) auxiliary space.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -341,13 +363,13 @@
 
 ## 📈 Progress Overview
 
-**27 / 150 problems completed or practised**
+**28 / 150 problems completed or practised**
 
-- Easy: 12
+- Easy: 13
 - Medium: 14
 - Hard: 1
 
-**Progress: 18.00%**
+**Progress: 18.67%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
