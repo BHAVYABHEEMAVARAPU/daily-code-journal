@@ -1,18 +1,18 @@
 
-# DSA Progress Tracker – November 2026
+# DSA Progress Tracker – December 2026
 
 ## 🎯 Overall Progress
 
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 28 |
-| Problems Remaining | 122 |
-| Overall Progress | 18.67% |
+| Problems Practised | 29 |
+| Problems Remaining | 121 |
+| Overall Progress | 19.33% |
 | Easy Problems | 13 |
-| Medium Problems | 14 |
+| Medium Problems | 15 |
 | Hard Problems | 1 |
-| Days Completed | 16 |
+| Days Completed | 17 |
 
 ## 📅 Daily Progress
 
@@ -46,6 +46,7 @@
 | Day 14 | Find the Duplicate Number | Arrays & Hashing | Medium | Completed – Hash Map Frequency Counting |
 | Day 15 | Find Minimum in Rotated Sorted Array | Binary Search | Medium | Completed – Modified Binary Search |
 | Day 16 | Climbing Stairs | Dynamic Programming | Easy | Completed – Bottom-Up DP (Tabulation) |
+| Day 17 | House Robber | Dynamic Programming | Medium | Completed – Bottom-Up DP (O(1) Space Optimization) |
 
 ---
 
@@ -322,6 +323,24 @@
 
 **Next Improvement:** Optimize the solution to O(1) auxiliary space using two variables instead of a DP array.
 
+### Day 17 – Dynamic Programming
+
+**Problem Practised:**
+- House Robber
+
+**Key Learnings:**
+- Understanding Dynamic Programming through decision-making.
+- Identifying overlapping subproblems.
+- Understanding the choice between robbing and skipping a house.
+- Deriving recurrence relations using previously calculated states.
+- Maintaining two variables to track previous maximum values.
+- Implementing Bottom-Up Dynamic Programming.
+- Optimizing space complexity from O(n) to O(1).
+- Understanding state transitions using two variables.
+- Achieving O(n) time complexity and O(1) auxiliary space.
+
+**Next Improvement:** Explore House Robber II, where the houses are arranged in a circle and the first and last houses are considered adjacent.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -340,6 +359,7 @@
 - Array Traversal and Optimization
 - Rotated Sorted Arrays
 - Dynamic Programming
+- Space Optimization
 
 ## 🚀 Next Goals
 
@@ -355,6 +375,7 @@
 - Learn Floyd's Tortoise and Hare algorithm for Find the Duplicate Number.
 - Practise Dynamic Programming problems and identify recurrence relations.
 - Optimize Climbing Stairs using O(1) auxiliary space.
+- Solve House Robber II using circular array DP.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -363,13 +384,13 @@
 
 ## 📈 Progress Overview
 
-**28 / 150 problems completed or practised**
+**29 / 150 problems completed or practised**
 
 - Easy: 13
-- Medium: 14
+- Medium: 15
 - Hard: 1
 
-**Progress: 18.67%**
+**Progress: 19.33%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
