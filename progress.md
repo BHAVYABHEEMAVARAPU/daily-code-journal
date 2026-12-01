@@ -6,10 +6,10 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 29 |
-| Problems Remaining | 121 |
-| Overall Progress | 19.33% |
-| Easy Problems | 13 |
+| Problems Practised | 30 |
+| Problems Remaining | 120 |
+| Overall Progress | 20.00% |
+| Easy Problems | 14 |
 | Medium Problems | 15 |
 | Hard Problems | 1 |
 | Days Completed | 17 |
@@ -47,6 +47,7 @@
 | Day 15 | Find Minimum in Rotated Sorted Array | Binary Search | Medium | Completed – Modified Binary Search |
 | Day 16 | Climbing Stairs | Dynamic Programming | Easy | Completed – Bottom-Up DP (Tabulation) |
 | Day 17 | House Robber | Dynamic Programming | Medium | Completed – Bottom-Up DP (O(1) Space Optimization) |
+| Day 17 | Largest Element in an Array | Arrays | Easy | Completed – Linear Traversal |
 
 ---
 
@@ -323,10 +324,11 @@
 
 **Next Improvement:** Optimize the solution to O(1) auxiliary space using two variables instead of a DP array.
 
-### Day 17 – Dynamic Programming
+### Day 17 – Dynamic Programming & Arrays
 
-**Problem Practised:**
+**Problems Practised:**
 - House Robber
+- Largest Element in an Array
 
 **Key Learnings:**
 - Understanding Dynamic Programming through decision-making.
@@ -337,9 +339,15 @@
 - Implementing Bottom-Up Dynamic Programming.
 - Optimizing space complexity from O(n) to O(1).
 - Understanding state transitions using two variables.
-- Achieving O(n) time complexity and O(1) auxiliary space.
+- Achieving O(n) time complexity and O(1) auxiliary space for House Robber.
+- Finding the largest element using a single linear traversal.
+- Initializing and updating a maximum-value variable while iterating through an array.
+- Using a while loop to examine every array element.
+- Achieving O(n) time complexity and O(1) auxiliary space for Largest Element in an Array.
 
-**Next Improvement:** Explore House Robber II, where the houses are arranged in a circle and the first and last houses are considered adjacent.
+**Next Improvements:**
+- Explore House Robber II, where the houses are arranged in a circle and the first and last houses are considered adjacent.
+- Practise finding the second largest element in an array.
 
 ---
 
@@ -376,6 +384,7 @@
 - Practise Dynamic Programming problems and identify recurrence relations.
 - Optimize Climbing Stairs using O(1) auxiliary space.
 - Solve House Robber II using circular array DP.
+- Practise finding the second largest element in an array.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -384,13 +393,13 @@
 
 ## 📈 Progress Overview
 
-**29 / 150 problems completed or practised**
+**30 / 150 problems completed or practised**
 
-- Easy: 13
+- Easy: 14
 - Medium: 15
 - Hard: 1
 
-**Progress: 19.33%**
+**Progress: 20.00%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
