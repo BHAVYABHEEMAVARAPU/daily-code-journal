@@ -6,13 +6,13 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 30 |
-| Problems Remaining | 120 |
-| Overall Progress | 20.00% |
-| Easy Problems | 14 |
+| Problems Practised | 31 |
+| Problems Remaining | 119 |
+| Overall Progress | 20.67% |
+| Easy Problems | 15 |
 | Medium Problems | 15 |
 | Hard Problems | 1 |
-| Days Completed | 17 |
+| Days Completed | 18 |
 
 ## 📅 Daily Progress
 
@@ -48,6 +48,7 @@
 | Day 16 | Climbing Stairs | Dynamic Programming | Easy | Completed – Bottom-Up DP (Tabulation) |
 | Day 17 | House Robber | Dynamic Programming | Medium | Completed – Bottom-Up DP (O(1) Space Optimization) |
 | Day 17 | Largest Element in an Array | Arrays | Easy | Completed – Linear Traversal |
+| Day 18 | Single Number | Arrays & Bit Manipulation | Easy | Completed – Hash Map Frequency Counting |
 
 ---
 
@@ -349,6 +350,21 @@
 - Explore House Robber II, where the houses are arranged in a circle and the first and last houses are considered adjacent.
 - Practise finding the second largest element in an array.
 
+### Day 18 – Arrays & Bit Manipulation
+
+**Problem Practised:**
+- Single Number (LeetCode 136)
+
+**Key Learnings:**
+- Using dictionaries for frequency counting.
+- Updating dictionary frequencies using the `get()` method.
+- Identifying unique elements through frequency comparison.
+- Understanding two-pass array traversal.
+- Achieving O(n) time complexity and O(n) auxiliary space using a hash map.
+- Recognizing XOR as an optimization for constant auxiliary space.
+
+**Next Improvement:** Implement the XOR approach to solve Single Number in O(n) time and O(1) auxiliary space.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -368,6 +384,7 @@
 - Rotated Sorted Arrays
 - Dynamic Programming
 - Space Optimization
+- Bit Manipulation
 
 ## 🚀 Next Goals
 
@@ -385,6 +402,7 @@
 - Optimize Climbing Stairs using O(1) auxiliary space.
 - Solve House Robber II using circular array DP.
 - Practise finding the second largest element in an array.
+- Implement the XOR approach for Single Number.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -393,13 +411,13 @@
 
 ## 📈 Progress Overview
 
-**30 / 150 problems completed or practised**
+**31 / 150 problems completed or practised**
 
-- Easy: 14
+- Easy: 15
 - Medium: 15
 - Hard: 1
 
-**Progress: 20.00%**
+**Progress: 20.67%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
