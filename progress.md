@@ -6,13 +6,13 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 31 |
-| Problems Remaining | 119 |
-| Overall Progress | 20.67% |
-| Easy Problems | 15 |
+| Problems Practised | 34 |
+| Problems Remaining | 116 |
+| Overall Progress | 22.67% |
+| Easy Problems | 18 |
 | Medium Problems | 15 |
 | Hard Problems | 1 |
-| Days Completed | 18 |
+| Days Completed | 19 |
 
 ## 📅 Daily Progress
 
@@ -49,6 +49,9 @@
 | Day 17 | House Robber | Dynamic Programming | Medium | Completed – Bottom-Up DP (O(1) Space Optimization) |
 | Day 17 | Largest Element in an Array | Arrays | Easy | Completed – Linear Traversal |
 | Day 18 | Single Number | Arrays & Bit Manipulation | Easy | Completed – Hash Map Frequency Counting |
+| Day 19 | Add Digits | Math & Geometry | Easy | Completed – Repeated Digit Sum |
+| Day 19 | Concatenation of Array | Arrays | Easy | Completed – Array Concatenation |
+| Day 19 | Rotate Array by One | Arrays | Easy | Completed – In-Place Left Rotation |
 
 ---
 
@@ -365,6 +368,44 @@
 
 **Next Improvement:** Implement the XOR approach to solve Single Number in O(n) time and O(1) auxiliary space.
 
+### Day 19 – Arrays & Math
+
+**Problems Practised:**
+- Add Digits (LeetCode 258)
+- Concatenation of Array (LeetCode 1929)
+- Rotate Array by One (GeeksforGeeks)
+
+**Key Learnings:**
+
+**Add Digits:**
+- Extracting digits using modulo 10.
+- Removing digits using integer division.
+- Repeatedly calculating the sum of digits until a single digit remains.
+- Understanding nested while loops.
+- Understanding mathematical digit manipulation.
+- Achieving O(log n) time complexity and O(1) auxiliary space.
+- Exploring the Digital Root formula as an optimization.
+
+**Concatenation of Array:**
+- Understanding array concatenation.
+- Using Python list addition to combine an array with itself.
+- Creating a new array from an existing array.
+- Understanding how list concatenation works.
+- Achieving O(n) time complexity and O(n) space complexity for the resulting array.
+
+**Rotate Array by One:**
+- Understanding left rotation of arrays.
+- Using a temporary variable to preserve the first element.
+- Updating array elements through indexing.
+- Performing in-place array modifications.
+- Understanding linear traversal.
+- Achieving O(n) time complexity and O(1) auxiliary space.
+
+**Next Improvements:**
+- Explore the Digital Root formula for Add Digits.
+- Practise right rotation and rotation by k positions.
+- Explore different approaches to array concatenation.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -377,10 +418,14 @@
 - Sorting
 - Two Pointers
 - Math & Geometry
+- Digit Manipulation
+- Digital Root
 - Searching
 - Binary Search
 - Matrix Traversal
 - Array Traversal and Optimization
+- Array Concatenation
+- Array Rotation
 - Rotated Sorted Arrays
 - Dynamic Programming
 - Space Optimization
@@ -403,6 +448,9 @@
 - Solve House Robber II using circular array DP.
 - Practise finding the second largest element in an array.
 - Implement the XOR approach for Single Number.
+- Optimize Add Digits using the Digital Root formula.
+- Practise array rotation by k positions.
+- Explore different approaches to array concatenation.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -411,13 +459,13 @@
 
 ## 📈 Progress Overview
 
-**31 / 150 problems completed or practised**
+**34 / 150 problems completed or practised**
 
-- Easy: 15
+- Easy: 18
 - Medium: 15
 - Hard: 1
 
-**Progress: 20.67%**
+**Progress: 22.67%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
