@@ -6,13 +6,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 34 |
-| Problems Remaining | 116 |
-| Overall Progress | 22.67% |
-| Easy Problems | 18 |
-| Medium Problems | 15 |
+| Problems Practised | 37 |
+| Problems Remaining | 113 |
+| Overall Progress | 24.67% |
+| Easy Problems | 19 |
+| Medium Problems | 16 |
 | Hard Problems | 1 |
-| Days Completed | 19 |
+| Unclassified Problems | 1 |
+| Days Completed | 20 |
 
 ## 📅 Daily Progress
 
@@ -52,6 +53,9 @@
 | Day 19 | Add Digits | Math & Geometry | Easy | Completed – Repeated Digit Sum |
 | Day 19 | Concatenation of Array | Arrays | Easy | Completed – Array Concatenation |
 | Day 19 | Rotate Array by One | Arrays | Easy | Completed – In-Place Left Rotation |
+| Day 20 | Find Mirror Exception | Arrays & Hashing / Math | Unclassified | Completed – Set and Digit Reversal |
+| Day 20 | Length of Last Word | Strings | Easy | Completed – String Splitting |
+| Day 20 | Majority Element II | Arrays & Hashing | Medium | Completed – Hash Map Frequency Counting |
 
 ---
 
@@ -406,6 +410,40 @@
 - Practise right rotation and rotation by k positions.
 - Explore different approaches to array concatenation.
 
+### Day 20 – Arrays, Strings & Hashing
+
+**Problems Practised:**
+- Find Mirror Exception
+- Length of Last Word (LeetCode 58)
+- Majority Element II (LeetCode 229)
+
+**Key Learnings:**
+
+**Find Mirror Exception:**
+- Using sets for efficient membership checking.
+- Reversing digits using modulo and integer division.
+- Combining hashing with mathematical operations.
+- Understanding digit reversal.
+
+**Length of Last Word:**
+- Using the `split()` method to separate words.
+- Accessing the last element using negative indexing.
+- Finding string length using `len()`.
+- Handling multiple spaces in strings.
+
+**Majority Element II:**
+- Using dictionaries for frequency counting.
+- Applying the `n // 3` threshold.
+- Identifying multiple majority elements.
+- Using sets to avoid duplicate results.
+- Understanding O(n) time complexity and O(n) auxiliary space.
+- Recognizing the extended Boyer-Moore Voting Algorithm as an optimization.
+
+**Next Improvements:**
+- Explore the extended Boyer-Moore Voting Algorithm for Majority Element II.
+- Practise more string manipulation problems.
+- Explore alternative approaches to digit reversal.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -415,10 +453,13 @@
 - Dictionaries and Sets
 - Frequency Counting
 - Strings
+- String Manipulation
+- String Splitting
 - Sorting
 - Two Pointers
 - Math & Geometry
 - Digit Manipulation
+- Digit Reversal
 - Digital Root
 - Searching
 - Binary Search
@@ -430,6 +471,8 @@
 - Dynamic Programming
 - Space Optimization
 - Bit Manipulation
+- Hash Set Membership
+- Majority Element II
 
 ## 🚀 Next Goals
 
@@ -451,6 +494,9 @@
 - Optimize Add Digits using the Digital Root formula.
 - Practise array rotation by k positions.
 - Explore different approaches to array concatenation.
+- Explore the extended Boyer-Moore Voting Algorithm for Majority Element II.
+- Practise more string manipulation problems.
+- Explore alternative approaches to digit reversal.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -459,13 +505,14 @@
 
 ## 📈 Progress Overview
 
-**34 / 150 problems completed or practised**
+**37 / 150 problems completed or practised**
 
-- Easy: 18
-- Medium: 15
+- Easy: 19
+- Medium: 16
 - Hard: 1
+- Unclassified: 1
 
-**Progress: 22.67%**
+**Progress: 24.67%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
