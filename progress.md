@@ -6,14 +6,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 37 |
-| Problems Remaining | 113 |
-| Overall Progress | 24.67% |
-| Easy Problems | 19 |
+| Problems Practised | 39 |
+| Problems Remaining | 111 |
+| Overall Progress | 26.00% |
+| Easy Problems | 20 |
 | Medium Problems | 16 |
 | Hard Problems | 1 |
-| Unclassified Problems | 1 |
-| Days Completed | 20 |
+| Unclassified Problems | 2 |
+| Days Completed | 21 |
 
 ## 📅 Daily Progress
 
@@ -56,6 +56,8 @@
 | Day 20 | Find Mirror Exception | Arrays & Hashing / Math | Unclassified | Completed – Set and Digit Reversal |
 | Day 20 | Length of Last Word | Strings | Easy | Completed – String Splitting |
 | Day 20 | Majority Element II | Arrays & Hashing | Medium | Completed – Hash Map Frequency Counting |
+| Day 21 | Palindrome Check | Strings | Unclassified | Completed – String Reversal |
+| Day 21 | Score of a String (LeetCode 3110) | Strings / Math | Easy | Completed – ASCII Value Difference |
 
 ---
 
@@ -444,6 +446,34 @@
 - Practise more string manipulation problems.
 - Explore alternative approaches to digit reversal.
 
+### Day 21 – Strings
+
+**Problems Practised:**
+- Palindrome Check
+- Score of a String (LeetCode 3110)
+
+**Key Learnings:**
+
+**Palindrome Check:**
+- Understanding palindrome strings.
+- Reversing strings using slicing with `[::-1]`.
+- Comparing the original string with its reversed version.
+- Returning Boolean values based on a condition.
+- Understanding O(n) time complexity and O(n) space complexity due to string reversal.
+
+**Score of a String:**
+- Understanding ASCII values using Python's `ord()` function.
+- Calculating the absolute difference between adjacent characters.
+- Using `abs()` to obtain non-negative differences.
+- Iterating through consecutive character pairs.
+- Accumulating the differences to calculate the final score.
+- Understanding O(n) time complexity and O(1) auxiliary space.
+
+**Next Improvements:**
+- Practise palindrome problems using the two-pointer approach.
+- Explore alternative ways to reverse and compare strings.
+- Continue practising string traversal and character manipulation.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -455,6 +485,11 @@
 - Strings
 - String Manipulation
 - String Splitting
+- String Reversal
+- String Slicing
+- Palindrome Checking
+- ASCII Values
+- Character Difference
 - Sorting
 - Two Pointers
 - Math & Geometry
@@ -496,6 +531,8 @@
 - Explore different approaches to array concatenation.
 - Explore the extended Boyer-Moore Voting Algorithm for Majority Element II.
 - Practise more string manipulation problems.
+- Practise palindrome checking using the two-pointer approach.
+- Continue solving problems involving ASCII values and adjacent character comparisons.
 - Explore alternative approaches to digit reversal.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
@@ -505,14 +542,14 @@
 
 ## 📈 Progress Overview
 
-**37 / 150 problems completed or practised**
+**39 / 150 problems completed or practised**
 
-- Easy: 19
+- Easy: 20
 - Medium: 16
 - Hard: 1
-- Unclassified: 1
+- Unclassified: 2
 
-**Progress: 24.67%**
+**Progress: 26.00%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
