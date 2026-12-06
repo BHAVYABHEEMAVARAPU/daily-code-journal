@@ -1,4 +1,3 @@
-
 # DSA Progress Tracker – December 2026
 
 ## 🎯 Overall Progress
@@ -6,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 39 |
-| Problems Remaining | 111 |
-| Overall Progress | 26.00% |
-| Easy Problems | 20 |
+| Problems Practised | 40 |
+| Problems Remaining | 110 |
+| Overall Progress | 26.67% |
+| Easy Problems | 21 |
 | Medium Problems | 16 |
 | Hard Problems | 1 |
 | Unclassified Problems | 2 |
-| Days Completed | 21 |
+| Days Completed | 22 |
 
 ## 📅 Daily Progress
 
@@ -58,6 +57,7 @@
 | Day 20 | Majority Element II | Arrays & Hashing | Medium | Completed – Hash Map Frequency Counting |
 | Day 21 | Palindrome Check | Strings | Unclassified | Completed – String Reversal |
 | Day 21 | Score of a String (LeetCode 3110) | Strings / Math | Easy | Completed – ASCII Value Difference |
+| Day 22 | Move Zeroes (LeetCode 283) | Arrays / Two Pointers | Easy | Completed – In-Place Array Modification |
 
 ---
 
@@ -474,11 +474,43 @@
 - Explore alternative ways to reverse and compare strings.
 - Continue practising string traversal and character manipulation.
 
+### Day 22 – Arrays & Two Pointers
+
+**Problem Practised:**
+- Move Zeroes (LeetCode 283)
+
+**Key Learnings:**
+- Understanding in-place array modification.
+- Counting the number of zeroes encountered during traversal.
+- Moving non-zero elements towards the beginning of the array.
+- Using the offset `i - c` to determine the correct position for each non-zero element.
+- Maintaining the relative order of non-zero elements.
+- Filling the remaining positions with zeroes.
+- Understanding the two-pass array traversal approach.
+- Learning how to modify an array without creating an additional array.
+- Achieving O(n) time complexity and O(1) auxiliary space.
+
+**Approach:**
+- Traverse the array and count the zeroes.
+- Move every non-zero element to its correct position using the zero count as an offset.
+- Fill the remaining positions at the end of the array with zeroes.
+
+**Complexity Analysis:**
+- Time Complexity: O(n) – The array is traversed twice.
+- Auxiliary Space Complexity: O(1) – The modification is performed in place.
+
 ---
 
 ## 🧠 Topics Covered So Far
 
 - Arrays
+- In-Place Array Modification
+- Array Traversal
+- Array Concatenation
+- Array Rotation
+- Zero Counting
+- Two-Pass Array Traversal
+- Two Pointers
 - Hashing
 - Dictionaries and Sets
 - Frequency Counting
@@ -491,7 +523,6 @@
 - ASCII Values
 - Character Difference
 - Sorting
-- Two Pointers
 - Math & Geometry
 - Digit Manipulation
 - Digit Reversal
@@ -499,9 +530,6 @@
 - Searching
 - Binary Search
 - Matrix Traversal
-- Array Traversal and Optimization
-- Array Concatenation
-- Array Rotation
 - Rotated Sorted Arrays
 - Dynamic Programming
 - Space Optimization
@@ -542,14 +570,14 @@
 
 ## 📈 Progress Overview
 
-**39 / 150 problems completed or practised**
+**40 / 150 problems completed or practised**
 
-- Easy: 20
+- Easy: 21
 - Medium: 16
 - Hard: 1
 - Unclassified: 2
 
-**Progress: 26.00%**
+**Progress: 26.67%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
