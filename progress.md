@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 40 |
-| Problems Remaining | 110 |
-| Overall Progress | 26.67% |
-| Easy Problems | 21 |
+| Problems Practised | 41 |
+| Problems Remaining | 109 |
+| Overall Progress | 27.33% |
+| Easy Problems | 22 |
 | Medium Problems | 16 |
 | Hard Problems | 1 |
 | Unclassified Problems | 2 |
-| Days Completed | 22 |
+| Days Completed | 23 |
 
 ## 📅 Daily Progress
 
@@ -58,6 +58,7 @@
 | Day 21 | Palindrome Check | Strings | Unclassified | Completed – String Reversal |
 | Day 21 | Score of a String (LeetCode 3110) | Strings / Math | Easy | Completed – ASCII Value Difference |
 | Day 22 | Move Zeroes (LeetCode 283) | Arrays / Two Pointers | Easy | Completed – In-Place Array Modification |
+| Day 23 | Reverse Linked List (LeetCode 206) | Linked List | Easy | Completed – Iterative Three-Pointer Approach |
 
 ---
 
@@ -499,6 +500,40 @@
 - Time Complexity: O(n) – The array is traversed twice.
 - Auxiliary Space Complexity: O(1) – The modification is performed in place.
 
+### Day 23 – Linked List
+
+**Problem Practised:**
+- Reverse Linked List (LeetCode 206)
+
+**Key Learnings:**
+- Understanding singly linked lists and node connections.
+- Traversing a linked list using a while loop.
+- Using three pointers: `prev`, `curr`, and `next`.
+- Storing the next node before modifying the current node's link.
+- Reversing the direction of linked list pointers.
+- Moving the previous and current pointers forward.
+- Returning the previous pointer as the new head.
+- Understanding in-place linked list reversal.
+- Achieving O(n) time complexity and O(1) auxiliary space.
+
+**Approach:**
+- Initialize `curr` with the head and `prev` with `None`.
+- Store the next node before changing the current node's link.
+- Point `curr.next` towards `prev`.
+- Move `prev` and `curr` forward.
+- Continue until the linked list is completely reversed.
+- Return `prev` as the new head.
+
+**Complexity Analysis:**
+- Time Complexity: O(n) – Every node is visited once.
+- Auxiliary Space Complexity: O(1) – Only a constant number of pointers are used.
+
+**Important Observation:**
+
+Always store `curr.next` before reversing the current link. Otherwise, the remaining linked list may become inaccessible.
+
+**Next Improvement:** Practise recursive linked list reversal and understand how the recursive approach works.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -511,6 +546,11 @@
 - Zero Counting
 - Two-Pass Array Traversal
 - Two Pointers
+- Linked Lists
+- Singly Linked Lists
+- Linked List Traversal
+- Linked List Reversal
+- Pointer Manipulation
 - Hashing
 - Dictionaries and Sets
 - Frequency Counting
@@ -562,6 +602,8 @@
 - Practise palindrome checking using the two-pointer approach.
 - Continue solving problems involving ASCII values and adjacent character comparisons.
 - Explore alternative approaches to digit reversal.
+- Practise recursive linked list reversal.
+- Solve Merge Two Sorted Lists.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -570,14 +612,14 @@
 
 ## 📈 Progress Overview
 
-**40 / 150 problems completed or practised**
+**41 / 150 problems completed or practised**
 
-- Easy: 21
+- Easy: 22
 - Medium: 16
 - Hard: 1
 - Unclassified: 2
 
-**Progress: 26.67%**
+**Progress: 27.33%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
