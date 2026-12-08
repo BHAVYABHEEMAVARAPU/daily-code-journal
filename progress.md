@@ -1,3 +1,4 @@
+
 # DSA Progress Tracker – December 2026
 
 ## 🎯 Overall Progress
@@ -5,14 +6,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 41 |
-| Problems Remaining | 109 |
-| Overall Progress | 27.33% |
-| Easy Problems | 22 |
-| Medium Problems | 16 |
+| Problems Practised | 44 |
+| Problems Remaining | 106 |
+| Overall Progress | 29.33% |
+| Easy Problems | 23 |
+| Medium Problems | 17 |
 | Hard Problems | 1 |
-| Unclassified Problems | 2 |
-| Days Completed | 23 |
+| Unclassified Problems | 3 |
+| Days Completed | 24 |
 
 ## 📅 Daily Progress
 
@@ -59,6 +60,9 @@
 | Day 21 | Score of a String (LeetCode 3110) | Strings / Math | Easy | Completed – ASCII Value Difference |
 | Day 22 | Move Zeroes (LeetCode 283) | Arrays / Two Pointers | Easy | Completed – In-Place Array Modification |
 | Day 23 | Reverse Linked List (LeetCode 206) | Linked List | Easy | Completed – Iterative Three-Pointer Approach |
+| Day 24 | Find Lucky Integer in an Array (LeetCode 1394) | Arrays & Hashing | Easy | Completed – Hash Map Frequency Counting |
+| Day 24 | Intersection of Two Arrays | Arrays | Unclassified | Completed – Brute Force / Nested Loops |
+| Day 24 | Search a 2D Matrix II (LeetCode 240) | Arrays / Matrix | Medium | Completed – Brute Force Matrix Traversal |
 
 ---
 
@@ -534,6 +538,48 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 
 **Next Improvement:** Practise recursive linked list reversal and understand how the recursive approach works.
 
+### Day 24 – Arrays, Hashing & Matrix Traversal
+
+**Problems Practised:**
+- Find Lucky Integer in an Array (LeetCode 1394)
+- Intersection of Two Arrays
+- Search a 2D Matrix II (LeetCode 240)
+
+**Key Learnings:**
+
+**Find Lucky Integer in an Array:**
+- Understanding frequency counting in arrays.
+- Using a hash map to store the frequency of each element.
+- Iterating through dictionary entries to identify lucky integers.
+- Understanding the condition where an element's value equals its frequency.
+- Practising hash map-based problem-solving.
+
+**Intersection of Two Arrays:**
+- Understanding how to find common elements between two arrays.
+- Using nested loops to compare elements from both arrays.
+- Applying brute-force traversal to identify matching elements.
+- Understanding how nested loops increase the number of comparisons.
+- Practising array comparison and membership-related logic.
+
+**Search a 2D Matrix II:**
+- Understanding two-dimensional matrix representation.
+- Accessing matrix elements using row and column indices.
+- Using nested loops for brute-force matrix traversal.
+- Comparing each matrix element with the target.
+- Understanding the straightforward approach to searching in a matrix.
+- Recognizing that sorted row and column properties can help optimize searching.
+
+**Approaches Practised:**
+- Hash map frequency counting for Find Lucky Integer in an Array.
+- Brute-force nested loops for Intersection of Two Arrays.
+- Brute-force matrix traversal for Search a 2D Matrix II.
+
+**Next Improvements:**
+- Explore set-based approaches for Intersection of Two Arrays.
+- Learn the staircase search technique for Search a 2D Matrix II.
+- Understand how to search a sorted matrix in O(m + n) time.
+- Practise more hash map and matrix-based problems.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -554,6 +600,9 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Hashing
 - Dictionaries and Sets
 - Frequency Counting
+- Hash Map Frequency Counting
+- Array Intersection
+- Nested Loops
 - Strings
 - String Manipulation
 - String Splitting
@@ -570,6 +619,7 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Searching
 - Binary Search
 - Matrix Traversal
+- Brute Force Matrix Search
 - Rotated Sorted Arrays
 - Dynamic Programming
 - Space Optimization
@@ -604,6 +654,8 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Explore alternative approaches to digit reversal.
 - Practise recursive linked list reversal.
 - Solve Merge Two Sorted Lists.
+- Explore set-based solutions for Intersection of Two Arrays.
+- Learn staircase search for Search a 2D Matrix II.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -612,14 +664,14 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 
 ## 📈 Progress Overview
 
-**41 / 150 problems completed or practised**
+**44 / 150 problems completed or practised**
 
-- Easy: 22
-- Medium: 16
+- Easy: 23
+- Medium: 17
 - Hard: 1
-- Unclassified: 2
+- Unclassified: 3
 
-**Progress: 27.33%**
+**Progress: 29.33%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
