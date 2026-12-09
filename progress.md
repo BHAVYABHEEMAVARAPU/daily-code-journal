@@ -6,14 +6,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 44 |
-| Problems Remaining | 106 |
-| Overall Progress | 29.33% |
-| Easy Problems | 23 |
+| Problems Practised | 46 |
+| Problems Remaining | 104 |
+| Overall Progress | 30.67% |
+| Easy Problems | 24 |
 | Medium Problems | 17 |
 | Hard Problems | 1 |
-| Unclassified Problems | 3 |
-| Days Completed | 24 |
+| Unclassified Problems | 4 |
+| Days Completed | 25 |
 
 ## 📅 Daily Progress
 
@@ -63,6 +63,8 @@
 | Day 24 | Find Lucky Integer in an Array (LeetCode 1394) | Arrays & Hashing | Easy | Completed – Hash Map Frequency Counting |
 | Day 24 | Intersection of Two Arrays | Arrays | Unclassified | Completed – Brute Force / Nested Loops |
 | Day 24 | Search a 2D Matrix II (LeetCode 240) | Arrays / Matrix | Medium | Completed – Brute Force Matrix Traversal |
+| Day 25 | Max Consecutive Ones (LeetCode 485) | Arrays | Easy | Completed – Linear Traversal / Consecutive Counting |
+| Day 25 | Lower Bound | Binary Search | Unclassified | Completed – Binary Search |
 
 ---
 
@@ -580,6 +582,40 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Understand how to search a sorted matrix in O(m + n) time.
 - Practise more hash map and matrix-based problems.
 
+### Day 25 – Arrays & Binary Search
+
+**Problems Practised:**
+- Max Consecutive Ones (LeetCode 485)
+- Lower Bound
+
+**Key Learnings:**
+
+**Max Consecutive Ones:**
+- Traversing an array in a single pass.
+- Maintaining a counter for consecutive occurrences of `1`.
+- Resetting the current count when a `0` is encountered.
+- Maintaining the maximum consecutive count using `max()`.
+- Understanding how to track a running maximum.
+- Achieving O(n) time complexity and O(1) auxiliary space.
+
+**Lower Bound:**
+- Understanding the lower bound operation in a sorted array.
+- Finding the first index where the element is greater than or equal to the target.
+- Initializing the answer to `len(nums)` to handle cases where no valid index exists.
+- Applying binary search by comparing the middle element with the target.
+- Moving the search boundary to the left when a valid candidate is found.
+- Moving the search boundary to the right when the middle element is smaller than the target.
+- Achieving O(log n) time complexity and O(1) auxiliary space.
+
+**Approaches Practised:**
+- Linear traversal and consecutive counting for Max Consecutive Ones.
+- Binary search with candidate-answer tracking for Lower Bound.
+
+**Next Improvements:**
+- Practise more binary search boundary problems.
+- Compare lower bound with upper bound and search insert position.
+- Continue practising array traversal and running-count problems.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -618,6 +654,9 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Digital Root
 - Searching
 - Binary Search
+- Lower Bound
+- Consecutive Counting
+- Running Maximum
 - Matrix Traversal
 - Brute Force Matrix Search
 - Rotated Sorted Arrays
@@ -630,6 +669,7 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 ## 🚀 Next Goals
 
 - Continue practising Binary Search problems.
+- Practise lower bound, upper bound, and first-position search variations.
 - Implement optimized binary search for Search Insert Position.
 - Optimize First and Last Occurrence using binary search.
 - Optimize Search in Rotated Sorted Array using modified binary search.
@@ -664,14 +704,14 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 
 ## 📈 Progress Overview
 
-**44 / 150 problems completed or practised**
+**46 / 150 problems completed or practised**
 
-- Easy: 23
+- Easy: 24
 - Medium: 17
 - Hard: 1
-- Unclassified: 3
+- Unclassified: 4
 
-**Progress: 29.33%**
+**Progress: 30.67%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
