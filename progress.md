@@ -6,14 +6,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 46 |
-| Problems Remaining | 104 |
-| Overall Progress | 30.67% |
-| Easy Problems | 24 |
-| Medium Problems | 17 |
+| Problems Practised | 48 |
+| Problems Remaining | 102 |
+| Overall Progress | 32.00% |
+| Easy Problems | 25 |
+| Medium Problems | 18 |
 | Hard Problems | 1 |
 | Unclassified Problems | 4 |
-| Days Completed | 25 |
+| Days Completed | 26 |
 
 ## 📅 Daily Progress
 
@@ -65,6 +65,8 @@
 | Day 24 | Search a 2D Matrix II (LeetCode 240) | Arrays / Matrix | Medium | Completed – Brute Force Matrix Traversal |
 | Day 25 | Max Consecutive Ones (LeetCode 485) | Arrays | Easy | Completed – Linear Traversal / Consecutive Counting |
 | Day 25 | Lower Bound | Binary Search | Unclassified | Completed – Binary Search |
+| Day 26 | Palindrome Number (LeetCode 9) | Math | Easy | Completed – Number Reversal |
+| Day 26 | Maximum Subarray (LeetCode 53) | Arrays / Dynamic Programming | Medium | Completed – Kadane's Algorithm |
 
 ---
 
@@ -616,6 +618,38 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Compare lower bound with upper bound and search insert position.
 - Continue practising array traversal and running-count problems.
 
+### Day 26 – Math, Arrays & Dynamic Programming
+
+**Problems Practised:**
+- Palindrome Number (LeetCode 9)
+- Maximum Subarray (LeetCode 53)
+
+**Key Learnings:**
+
+**Palindrome Number:**
+- Extracting digits using modulo 10.
+- Building a reversed integer by multiplying the current result by 10 and adding each extracted digit.
+- Removing the last digit using integer division by 10.
+- Comparing the reversed number with the original number to determine whether it is a palindrome.
+- Understanding why negative integers are not palindromes under this approach.
+- Achieving O(log10(n)) time complexity and O(1) auxiliary space.
+
+**Maximum Subarray:**
+- Understanding the maximum-sum contiguous subarray problem.
+- Applying Kadane's Algorithm using a running sum.
+- Updating the maximum subarray sum during a single traversal.
+- Resetting the running sum when it becomes negative.
+- Handling arrays containing negative numbers.
+- Achieving O(n) time complexity and O(1) auxiliary space.
+
+**Approaches Practised:**
+- Number reversal for Palindrome Number.
+- Kadane's Algorithm for Maximum Subarray.
+
+**Next Improvements:**
+- Explore the half-reversal approach for Palindrome Number.
+- Practise more Kadane's Algorithm variations and maximum subarray problems.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -665,6 +699,11 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Bit Manipulation
 - Hash Set Membership
 - Majority Element II
+- Integer Palindrome Checking
+- Number Reversal
+- Kadane's Algorithm
+- Maximum Subarray Sum
+- Running Sum Optimization
 
 ## 🚀 Next Goals
 
@@ -698,20 +737,22 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Learn staircase search for Search a 2D Matrix II.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
+- Practise more Kadane's Algorithm variations and maximum subarray problems.
+- Explore the half-reversal approach for Palindrome Number.
 - Maintain consistency by documenting solutions and learnings every day.
 
 ---
 
 ## 📈 Progress Overview
 
-**46 / 150 problems completed or practised**
+**48 / 150 problems completed or practised**
 
-- Easy: 24
-- Medium: 17
+- Easy: 25
+- Medium: 18
 - Hard: 1
 - Unclassified: 4
 
-**Progress: 30.67%**
+**Progress: 32.00%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
