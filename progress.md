@@ -6,14 +6,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 48 |
-| Problems Remaining | 102 |
-| Overall Progress | 32.00% |
-| Easy Problems | 25 |
+| Problems Practised | 50 |
+| Problems Remaining | 100 |
+| Overall Progress | 33.33% |
+| Easy Problems | 27 |
 | Medium Problems | 18 |
 | Hard Problems | 1 |
 | Unclassified Problems | 4 |
-| Days Completed | 26 |
+| Days Completed | 27 |
 
 ## 📅 Daily Progress
 
@@ -67,6 +67,8 @@
 | Day 25 | Lower Bound | Binary Search | Unclassified | Completed – Binary Search |
 | Day 26 | Palindrome Number (LeetCode 9) | Math | Easy | Completed – Number Reversal |
 | Day 26 | Maximum Subarray (LeetCode 53) | Arrays / Dynamic Programming | Medium | Completed – Kadane's Algorithm |
+| Day 27 | Reverse String | Strings / In-Place Modification | Easy | Completed – Built-in Reverse Method |
+| Day 27 | Contains Nearby Duplicate (LeetCode 219) | Arrays & Hashing | Easy | Completed – Hash Map / Last Seen Index |
 
 ---
 
@@ -650,6 +652,38 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Explore the half-reversal approach for Palindrome Number.
 - Practise more Kadane's Algorithm variations and maximum subarray problems.
 
+### Day 27 – Strings, Arrays & Hashing
+
+**Problems Practised:**
+- Reverse String
+- Contains Nearby Duplicate (LeetCode 219)
+
+**Key Learnings:**
+
+**Reverse String:**
+- Understanding in-place string reversal when the input is represented as a mutable list of characters.
+- Using Python's built-in `list.reverse()` method to reverse the list directly.
+- Recognizing that the method modifies the original list rather than creating a new reversed list.
+- Understanding O(n) time complexity and O(1) auxiliary space for in-place reversal.
+
+**Contains Nearby Duplicate:**
+- Understanding how to detect whether the same value appears within a specified index distance.
+- Using a dictionary to store the most recent index of each number.
+- Traversing an array with `enumerate()` to access both the index and value.
+- Checking whether `i - seen[num] <= k` when a number appears again.
+- Updating the stored index so it always represents the most recent occurrence.
+- Returning `True` as soon as a qualifying nearby duplicate is found.
+- Achieving O(n) time complexity and O(n) auxiliary space.
+
+**Approaches Practised:**
+- In-place reversal using Python's built-in `reverse()` method.
+- Hash map-based last-seen index tracking for nearby duplicate detection.
+
+**Next Improvements:**
+- Practise reversing a character list using the two-pointer technique.
+- Explore a sliding-window set approach for Contains Nearby Duplicate.
+- Continue practising hash map and string manipulation problems.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -704,6 +738,12 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Kadane's Algorithm
 - Maximum Subarray Sum
 - Running Sum Optimization
+- In-Place String Reversal
+- Python List Methods
+- Nearby Duplicate Detection
+- Last Seen Index
+- Hash Map Index Tracking
+- Index Difference
 
 ## 🚀 Next Goals
 
@@ -738,6 +778,9 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
 - Practise more Kadane's Algorithm variations and maximum subarray problems.
+- Practise reversing strings using the two-pointer technique.
+- Explore a sliding-window set approach for Contains Nearby Duplicate.
+- Continue practising hash map and string manipulation problems.
 - Explore the half-reversal approach for Palindrome Number.
 - Maintain consistency by documenting solutions and learnings every day.
 
@@ -745,14 +788,14 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 
 ## 📈 Progress Overview
 
-**48 / 150 problems completed or practised**
+**50 / 150 problems completed or practised**
 
-- Easy: 25
+- Easy: 27
 - Medium: 18
 - Hard: 1
 - Unclassified: 4
 
-**Progress: 32.00%**
+**Progress: 33.33%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
