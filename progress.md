@@ -1,4 +1,3 @@
-
 # DSA Progress Tracker – December 2026
 
 ## 🎯 Overall Progress
@@ -6,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 50 |
-| Problems Remaining | 100 |
-| Overall Progress | 33.33% |
-| Easy Problems | 27 |
+| Problems Practised | 53 |
+| Problems Remaining | 97 |
+| Overall Progress | 35.33% |
+| Easy Problems | 30 |
 | Medium Problems | 18 |
 | Hard Problems | 1 |
 | Unclassified Problems | 4 |
-| Days Completed | 27 |
+| Days Completed | 28 |
 
 ## 📅 Daily Progress
 
@@ -69,6 +68,9 @@
 | Day 26 | Maximum Subarray (LeetCode 53) | Arrays / Dynamic Programming | Medium | Completed – Kadane's Algorithm |
 | Day 27 | Reverse String | Strings / In-Place Modification | Easy | Completed – Built-in Reverse Method |
 | Day 27 | Contains Nearby Duplicate (LeetCode 219) | Arrays & Hashing | Easy | Completed – Hash Map / Last Seen Index |
+| Day 28 | Upper Bound | Binary Search | Easy | Completed – Binary Search |
+| Day 28 | Find All Numbers Disappeared in an Array (LeetCode 448) | Arrays & Hashing | Easy | Completed – Brute Force Membership Checking |
+| Day 28 | To Lower Case (LeetCode 709) | Strings | Easy | Completed – Python `lower()` Method |
 
 ---
 
@@ -684,6 +686,51 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Explore a sliding-window set approach for Contains Nearby Duplicate.
 - Continue practising hash map and string manipulation problems.
 
+### Day 28 – Binary Search, Arrays & Strings
+
+**Problems Practised:**
+- Upper Bound
+- Find All Numbers Disappeared in an Array (LeetCode 448)
+- To Lower Case (LeetCode 709)
+
+**Key Learnings:**
+
+**Upper Bound:**
+- Understanding the upper bound operation in a sorted array.
+- Finding the first index where an element is strictly greater than the target.
+- Initializing the answer to `len(nums)` to handle cases where no valid index exists.
+- Applying binary search by comparing the middle element with the target.
+- Saving a valid candidate and continuing the search in the left half.
+- Moving right when the middle element is less than or equal to the target.
+- Achieving O(log n) time complexity and O(1) auxiliary space.
+
+**Find All Numbers Disappeared in an Array:**
+- Understanding how to identify missing values in the range from 1 to n.
+- Iterating through the expected range of values.
+- Using list membership checks to determine whether a value is absent.
+- Appending missing values to a result list.
+- Understanding that list membership takes O(n) time in the worst case.
+- Recognizing that repeating list membership checks results in O(n²) time complexity.
+- Understanding that the result list requires O(k) output space, where k is the number of missing values.
+- Identifying a set-based membership check as an optimization that can achieve O(n) expected time with O(n) extra space.
+
+**To Lower Case:**
+- Converting uppercase characters in a string to lowercase.
+- Using Python's built-in `lower()` string method.
+- Understanding that strings are immutable in Python and the method returns a new string.
+- Achieving O(n) time complexity, with O(n) space for the resulting string.
+
+**Approaches Practised:**
+- Binary search with candidate-answer tracking for Upper Bound.
+- Brute-force range traversal and list membership checking for Find All Numbers Disappeared in an Array.
+- Built-in string conversion using `lower()` for To Lower Case.
+
+**Next Improvements:**
+- Practise more upper bound and lower bound binary search problems.
+- Optimize Find All Numbers Disappeared in an Array using a set.
+- Explore the in-place marking approach for missing-number problems.
+- Continue practising Python string manipulation and case-conversion problems.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -744,6 +791,14 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Last Seen Index
 - Hash Map Index Tracking
 - Index Difference
+- Upper Bound
+- Binary Search Boundary Search
+- Missing Number Detection
+- Brute Force Membership Checking
+- Set-Based Membership Optimization
+- Python String Methods
+- Case Conversion
+- Lowercase String Conversion
 
 ## 🚀 Next Goals
 
@@ -782,20 +837,24 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Explore a sliding-window set approach for Contains Nearby Duplicate.
 - Continue practising hash map and string manipulation problems.
 - Explore the half-reversal approach for Palindrome Number.
+- Practise more upper bound and lower bound binary search problems.
+- Optimize Find All Numbers Disappeared in an Array using a set.
+- Explore in-place marking for missing-number problems.
+- Practise more Python string manipulation and case-conversion problems.
 - Maintain consistency by documenting solutions and learnings every day.
 
 ---
 
 ## 📈 Progress Overview
 
-**50 / 150 problems completed or practised**
+**53 / 150 problems completed or practised**
 
-- Easy: 27
+- Easy: 30
 - Medium: 18
 - Hard: 1
 - Unclassified: 4
 
-**Progress: 33.33%**
+**Progress: 35.33%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
