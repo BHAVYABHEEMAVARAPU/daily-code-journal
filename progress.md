@@ -1,3 +1,4 @@
+
 # DSA Progress Tracker – December 2026
 
 ## 🎯 Overall Progress
@@ -5,14 +6,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 53 |
-| Problems Remaining | 97 |
-| Overall Progress | 35.33% |
-| Easy Problems | 30 |
+| Problems Practised | 54 |
+| Problems Remaining | 96 |
+| Overall Progress | 36.00% |
+| Easy Problems | 31 |
 | Medium Problems | 18 |
 | Hard Problems | 1 |
 | Unclassified Problems | 4 |
-| Days Completed | 28 |
+| Days Completed | 29 |
 
 ## 📅 Daily Progress
 
@@ -71,6 +72,7 @@
 | Day 28 | Upper Bound | Binary Search | Easy | Completed – Binary Search |
 | Day 28 | Find All Numbers Disappeared in an Array (LeetCode 448) | Arrays & Hashing | Easy | Completed – Brute Force Membership Checking |
 | Day 28 | To Lower Case (LeetCode 709) | Strings | Easy | Completed – Python `lower()` Method |
+| Day 29 | Transpose Matrix (LeetCode 867) | Arrays / Matrix | Easy | Completed – Nested Loops / Row-Column Index Swapping |
 
 ---
 
@@ -731,6 +733,33 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Explore the in-place marking approach for missing-number problems.
 - Continue practising Python string manipulation and case-conversion problems.
 
+### Day 29 – Arrays & Matrix Manipulation
+
+**Problem Practised:**
+- Transpose Matrix (LeetCode 867)
+
+**Key Learnings:**
+- Understanding matrix transposition.
+- Converting matrix rows into columns and columns into rows.
+- Calculating matrix dimensions using `len()`.
+- Creating a new matrix with reversed dimensions: columns × rows.
+- Using nested loops to traverse a two-dimensional array.
+- Swapping row and column indices using `res[j][i] = matrix[i][j]`.
+- Understanding matrix transformation through index manipulation.
+- Achieving O(m × n) time complexity and O(m × n) output space.
+
+**Approach Practised:**
+- Creating a new matrix and filling it using nested loops.
+
+**Complexity Analysis:**
+- Time Complexity: O(m × n) – Every element is visited once.
+- Auxiliary Space Complexity: O(m × n) – A new transposed matrix is created.
+
+**Next Improvements:**
+- Practise more matrix manipulation problems.
+- Explore matrix rotation and diagonal traversal.
+- Solve more two-dimensional array problems.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -799,6 +828,10 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Python String Methods
 - Case Conversion
 - Lowercase String Conversion
+- Matrix Transposition
+- Matrix Manipulation
+- Row-Column Index Swapping
+- Two-Dimensional Array Transformation
 
 ## 🚀 Next Goals
 
@@ -841,20 +874,23 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Optimize Find All Numbers Disappeared in an Array using a set.
 - Explore in-place marking for missing-number problems.
 - Practise more Python string manipulation and case-conversion problems.
+- Practise more matrix transposition and transformation problems.
+- Explore matrix rotation and diagonal traversal.
+- Solve more two-dimensional array problems.
 - Maintain consistency by documenting solutions and learnings every day.
 
 ---
 
 ## 📈 Progress Overview
 
-**53 / 150 problems completed or practised**
+**54 / 150 problems completed or practised**
 
-- Easy: 30
+- Easy: 31
 - Medium: 18
 - Hard: 1
 - Unclassified: 4
 
-**Progress: 35.33%**
+**Progress: 36.00%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
