@@ -6,14 +6,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 54 |
-| Problems Remaining | 96 |
-| Overall Progress | 36.00% |
-| Easy Problems | 31 |
+| Problems Practised | 55 |
+| Problems Remaining | 95 |
+| Overall Progress | 36.67% |
+| Easy Problems | 33 |
 | Medium Problems | 18 |
 | Hard Problems | 1 |
-| Unclassified Problems | 4 |
-| Days Completed | 29 |
+| Unclassified Problems | 3 |
+| Days Completed | 30 |
 
 ## 📅 Daily Progress
 
@@ -61,7 +61,7 @@
 | Day 22 | Move Zeroes (LeetCode 283) | Arrays / Two Pointers | Easy | Completed – In-Place Array Modification |
 | Day 23 | Reverse Linked List (LeetCode 206) | Linked List | Easy | Completed – Iterative Three-Pointer Approach |
 | Day 24 | Find Lucky Integer in an Array (LeetCode 1394) | Arrays & Hashing | Easy | Completed – Hash Map Frequency Counting |
-| Day 24 | Intersection of Two Arrays | Arrays | Unclassified | Completed – Brute Force / Nested Loops |
+| Day 24 | Intersection of Two Arrays (LeetCode 349) | Arrays & Hashing | Easy | Completed – Brute Force / Set-Based Intersection |
 | Day 24 | Search a 2D Matrix II (LeetCode 240) | Arrays / Matrix | Medium | Completed – Brute Force Matrix Traversal |
 | Day 25 | Max Consecutive Ones (LeetCode 485) | Arrays | Easy | Completed – Linear Traversal / Consecutive Counting |
 | Day 25 | Lower Bound | Binary Search | Unclassified | Completed – Binary Search |
@@ -73,6 +73,7 @@
 | Day 28 | Find All Numbers Disappeared in an Array (LeetCode 448) | Arrays & Hashing | Easy | Completed – Brute Force Membership Checking |
 | Day 28 | To Lower Case (LeetCode 709) | Strings | Easy | Completed – Python `lower()` Method |
 | Day 29 | Transpose Matrix (LeetCode 867) | Arrays / Matrix | Easy | Completed – Nested Loops / Row-Column Index Swapping |
+| Day 30 | Find Greatest Common Divisor of Array (LeetCode 1979) | Math | Easy | Completed – Minimum / Maximum and Brute Force Divisor Search |
 
 ---
 
@@ -552,7 +553,7 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 
 **Problems Practised:**
 - Find Lucky Integer in an Array (LeetCode 1394)
-- Intersection of Two Arrays
+- Intersection of Two Arrays (LeetCode 349)
 - Search a 2D Matrix II (LeetCode 240)
 
 **Key Learnings:**
@@ -566,10 +567,13 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 
 **Intersection of Two Arrays:**
 - Understanding how to find common elements between two arrays.
-- Using nested loops to compare elements from both arrays.
+- Using nested loops to compare elements from both arrays in the initial approach.
 - Applying brute-force traversal to identify matching elements.
 - Understanding how nested loops increase the number of comparisons.
-- Practising array comparison and membership-related logic.
+- Removing duplicates by converting arrays into sets.
+- Using hash-based membership checking to identify common elements.
+- Understanding expected O(n + m) time complexity for the set-based approach.
+- Improving the earlier brute-force approach through set operations.
 
 **Search a 2D Matrix II:**
 - Understanding two-dimensional matrix representation.
@@ -581,11 +585,11 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 
 **Approaches Practised:**
 - Hash map frequency counting for Find Lucky Integer in an Array.
-- Brute-force nested loops for Intersection of Two Arrays.
+- Brute-force nested loops and set-based intersection for Intersection of Two Arrays.
 - Brute-force matrix traversal for Search a 2D Matrix II.
 
 **Next Improvements:**
-- Explore set-based approaches for Intersection of Two Arrays.
+- Explore more optimized set-based approaches for array intersection.
 - Learn the staircase search technique for Search a 2D Matrix II.
 - Understand how to search a sorted matrix in O(m + n) time.
 - Practise more hash map and matrix-based problems.
@@ -760,6 +764,52 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Explore matrix rotation and diagonal traversal.
 - Solve more two-dimensional array problems.
 
+### Day 30 – Math, Arrays & Hashing
+
+**Problems Practised:**
+- Find Greatest Common Divisor of Array (LeetCode 1979)
+- Intersection of Two Arrays (LeetCode 349) – Revisited
+
+**Key Learnings:**
+
+**Find Greatest Common Divisor of Array:**
+- Finding minimum and maximum elements using `min()` and `max()`.
+- Understanding divisibility using the modulo operator.
+- Finding common divisors of two numbers.
+- Using descending traversal to find the greatest common divisor.
+- Understanding brute-force GCD calculation.
+- Exploring Python's `math.gcd()` optimization.
+- Understanding the relationship between the minimum and maximum elements and the GCD of the array.
+
+**Intersection of Two Arrays:**
+- Removing duplicates using sets.
+- Converting lists into sets.
+- Performing efficient membership checks.
+- Using set-based intersection.
+- Improving upon the earlier brute-force nested-loop approach.
+- Understanding expected O(n + m) time complexity.
+- Learning how hash-based lookup improves efficiency.
+
+**Approaches Practised:**
+- Brute-force divisor search for GCD.
+- Set-based membership checking for array intersection.
+
+**Complexity Analysis:**
+
+**Find Greatest Common Divisor of Array:**
+- Time Complexity: O(min(nums)) – In the worst case, divisors are checked from the minimum element downwards.
+- Auxiliary Space Complexity: O(1) – Only a constant number of variables are used.
+
+**Intersection of Two Arrays:**
+- Expected Time Complexity: O(n + m) – Set creation and membership checking.
+- Auxiliary Space Complexity: O(n + m) – Sets and the resulting intersection may require additional storage.
+
+**Next Improvements:**
+- Explore the Euclidean Algorithm for GCD.
+- Practise more mathematical problems involving divisibility.
+- Explore Python set operations.
+- Practise more array intersection and hashing problems.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -832,6 +882,13 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Matrix Manipulation
 - Row-Column Index Swapping
 - Two-Dimensional Array Transformation
+- Greatest Common Divisor (GCD)
+- Divisibility
+- Common Divisors
+- Brute Force Mathematical Search
+- Euclidean Algorithm
+- Set-Based Intersection
+- Hash-Based Membership Checking
 
 ## 🚀 Next Goals
 
@@ -861,7 +918,6 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Explore alternative approaches to digit reversal.
 - Practise recursive linked list reversal.
 - Solve Merge Two Sorted Lists.
-- Explore set-based solutions for Intersection of Two Arrays.
 - Learn staircase search for Search a 2D Matrix II.
 - Practise more Medium-level problems.
 - Gradually work towards solving Hard-level problems independently.
@@ -877,20 +933,23 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Practise more matrix transposition and transformation problems.
 - Explore matrix rotation and diagonal traversal.
 - Solve more two-dimensional array problems.
+- Explore the Euclidean Algorithm for calculating GCD.
+- Practise more mathematical problems involving divisibility.
+- Explore Python set operations and efficient intersection techniques.
 - Maintain consistency by documenting solutions and learnings every day.
 
 ---
 
 ## 📈 Progress Overview
 
-**54 / 150 problems completed or practised**
+**55 / 150 problems completed or practised**
 
-- Easy: 31
+- Easy: 33
 - Medium: 18
 - Hard: 1
-- Unclassified: 4
+- Unclassified: 3
 
-**Progress: 36.00%**
+**Progress: 36.67%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
