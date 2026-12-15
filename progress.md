@@ -1,4 +1,3 @@
-
 # DSA Progress Tracker – December 2026
 
 ## 🎯 Overall Progress
@@ -6,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 55 |
-| Problems Remaining | 95 |
-| Overall Progress | 36.67% |
-| Easy Problems | 33 |
-| Medium Problems | 18 |
+| Problems Practised | 57 |
+| Problems Remaining | 93 |
+| Overall Progress | 38.00% |
+| Easy Problems | 34 |
+| Medium Problems | 19 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 30 |
+| Days Completed | 31 |
 
 ## 📅 Daily Progress
 
@@ -74,6 +73,8 @@
 | Day 28 | To Lower Case (LeetCode 709) | Strings | Easy | Completed – Python `lower()` Method |
 | Day 29 | Transpose Matrix (LeetCode 867) | Arrays / Matrix | Easy | Completed – Nested Loops / Row-Column Index Swapping |
 | Day 30 | Find Greatest Common Divisor of Array (LeetCode 1979) | Math | Easy | Completed – Minimum / Maximum and Brute Force Divisor Search |
+| Day 31 | Min Cost Climbing Stairs (LeetCode 746) | Dynamic Programming | Easy | Completed – Bottom-Up DP / Tabulation |
+| Day 31 | Next Greater Element (GeeksforGeeks) | Arrays / Stack | Medium | Completed – Brute Force / Nested Loops |
 
 ---
 
@@ -810,6 +811,45 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Explore Python set operations.
 - Practise more array intersection and hashing problems.
 
+### Day 31 – Dynamic Programming & Stack
+
+**Problems Practised:**
+- Min Cost Climbing Stairs (LeetCode 746)
+- Next Greater Element (GeeksforGeeks)
+
+**Key Learnings:**
+
+**Min Cost Climbing Stairs:**
+- Understanding Dynamic Programming through minimum-cost optimization.
+- Implementing Bottom-Up DP using tabulation.
+- Creating a DP array to store previously calculated results.
+- Understanding base cases and state transitions.
+- Deriving the recurrence relation using one-step and two-step transitions.
+- Using `min()` to select the minimum cost.
+- Achieving O(n) time complexity and O(n) auxiliary space.
+- Exploring space optimization using two variables.
+
+**Next Greater Element:**
+- Understanding the concept of the next greater element.
+- Traversing arrays using nested loops.
+- Comparing each element with the elements to its right.
+- Finding the first strictly greater element.
+- Using Boolean flags to track whether a greater element is found.
+- Using `break` to stop unnecessary comparisons.
+- Returning -1 when no greater element exists.
+- Understanding brute-force array searching.
+- Achieving O(n²) time complexity.
+
+**Approaches Practised:**
+- Bottom-Up Dynamic Programming (Tabulation).
+- Brute-force nested loops for Next Greater Element.
+
+**Next Improvements:**
+- Optimize Min Cost Climbing Stairs using O(1) auxiliary space.
+- Learn the Monotonic Stack approach for Next Greater Element.
+- Practise more stack-based array problems.
+- Explore other Dynamic Programming problems.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -889,6 +929,16 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Euclidean Algorithm
 - Set-Based Intersection
 - Hash-Based Membership Checking
+- Min Cost Climbing Stairs
+- Bottom-Up Dynamic Programming
+- DP Tabulation
+- Minimum Cost Optimization
+- State Transitions
+- Next Greater Element
+- Stack
+- Monotonic Stack
+- Brute Force Array Searching
+- Nested Loop Traversal
 
 ## 🚀 Next Goals
 
@@ -936,20 +986,24 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Explore the Euclidean Algorithm for calculating GCD.
 - Practise more mathematical problems involving divisibility.
 - Explore Python set operations and efficient intersection techniques.
+- Optimize Min Cost Climbing Stairs using O(1) auxiliary space.
+- Learn the Monotonic Stack approach for Next Greater Element.
+- Practise more stack-based array problems.
+- Explore other Dynamic Programming problems.
 - Maintain consistency by documenting solutions and learnings every day.
 
 ---
 
 ## 📈 Progress Overview
 
-**55 / 150 problems completed or practised**
+**57 / 150 problems completed or practised**
 
-- Easy: 33
-- Medium: 18
+- Easy: 34
+- Medium: 19
 - Hard: 1
 - Unclassified: 3
 
-**Progress: 36.67%**
+**Progress: 38.00%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
