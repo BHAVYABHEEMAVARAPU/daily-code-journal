@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 57 |
-| Problems Remaining | 93 |
-| Overall Progress | 38.00% |
-| Easy Problems | 34 |
+| Problems Practised | 58 |
+| Problems Remaining | 92 |
+| Overall Progress | 38.67% |
+| Easy Problems | 35 |
 | Medium Problems | 19 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 31 |
+| Days Completed | 32 |
 
 ## 📅 Daily Progress
 
@@ -75,6 +75,7 @@
 | Day 30 | Find Greatest Common Divisor of Array (LeetCode 1979) | Math | Easy | Completed – Minimum / Maximum and Brute Force Divisor Search |
 | Day 31 | Min Cost Climbing Stairs (LeetCode 746) | Dynamic Programming | Easy | Completed – Bottom-Up DP / Tabulation |
 | Day 31 | Next Greater Element (GeeksforGeeks) | Arrays / Stack | Medium | Completed – Brute Force / Nested Loops |
+| Day 32 | Middle of the Linked List (LeetCode 876) | Linked List / Two Pointers | Easy | Completed – Slow and Fast Pointer Approach |
 
 ---
 
@@ -850,6 +851,41 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Practise more stack-based array problems.
 - Explore other Dynamic Programming problems.
 
+### Day 32 – Linked List & Two Pointers
+
+**Problem Practised:**
+- Middle of the Linked List (LeetCode 876)
+
+**Key Learnings:**
+- Understanding singly linked list traversal.
+- Implementing the Slow and Fast Pointer technique.
+- Initializing two pointers at the head node.
+- Moving the slow pointer one step at a time.
+- Moving the fast pointer two steps at a time.
+- Finding the middle node without calculating the linked list length.
+- Understanding how fast and slow pointers move at different speeds.
+- Handling both odd-length and even-length linked lists.
+- Returning the second middle node for even-length linked lists.
+- Achieving O(n) time complexity and O(1) auxiliary space.
+
+**Approach Practised:**
+- Two Pointer Technique (Slow and Fast Pointers).
+- Tortoise and Hare Algorithm.
+
+**Complexity Analysis:**
+- Time Complexity: O(n) – The fast pointer traverses the linked list at twice the speed.
+- Auxiliary Space Complexity: O(1) – Only two pointers are used.
+
+**Important Observation:**
+
+For an even-length linked list, the algorithm returns the second middle node, as required by LeetCode 876.
+
+**Next Improvements:**
+- Practise more linked list problems using two pointers.
+- Explore Linked List Cycle (LeetCode 141).
+- Practise finding the starting point of a linked list cycle.
+- Explore the Fast and Slow Pointer technique in other problems.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -866,7 +902,10 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Singly Linked Lists
 - Linked List Traversal
 - Linked List Reversal
+- Linked List Middle Node Detection
 - Pointer Manipulation
+- Slow and Fast Pointers
+- Tortoise and Hare Algorithm
 - Hashing
 - Dictionaries and Sets
 - Frequency Counting
@@ -940,6 +979,8 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Brute Force Array Searching
 - Nested Loop Traversal
 
+---
+
 ## 🚀 Next Goals
 
 - Continue practising Binary Search problems.
@@ -990,20 +1031,24 @@ Always store `curr.next` before reversing the current link. Otherwise, the remai
 - Learn the Monotonic Stack approach for Next Greater Element.
 - Practise more stack-based array problems.
 - Explore other Dynamic Programming problems.
+- Practise more linked list problems using the Slow and Fast Pointer technique.
+- Solve Linked List Cycle (LeetCode 141).
+- Practise finding the starting point of a linked list cycle.
+- Explore more problems involving linked list traversal and pointer manipulation.
 - Maintain consistency by documenting solutions and learnings every day.
 
 ---
 
 ## 📈 Progress Overview
 
-**57 / 150 problems completed or practised**
+**58 / 150 problems completed or practised**
 
-- Easy: 34
+- Easy: 35
 - Medium: 19
 - Hard: 1
 - Unclassified: 3
 
-**Progress: 38.00%**
+**Progress: 38.67%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
