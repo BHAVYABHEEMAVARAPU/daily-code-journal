@@ -1,3 +1,4 @@
+
 # DSA Progress Tracker – December 2026
 
 ## 🎯 Overall Progress
@@ -5,14 +6,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 58 |
-| Problems Remaining | 92 |
-| Overall Progress | 38.67% |
-| Easy Problems | 35 |
+| Problems Practised | 59 |
+| Problems Remaining | 91 |
+| Overall Progress | 39.33% |
+| Easy Problems | 36 |
 | Medium Problems | 19 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 32 |
+| Days Completed | 33 |
 
 ## 📅 Daily Progress
 
@@ -76,6 +77,7 @@
 | Day 31 | Min Cost Climbing Stairs (LeetCode 746) | Dynamic Programming | Easy | Completed – Bottom-Up DP / Tabulation |
 | Day 31 | Next Greater Element (GeeksforGeeks) | Arrays / Stack | Medium | Completed – Brute Force / Nested Loops |
 | Day 32 | Middle of the Linked List (LeetCode 876) | Linked List / Two Pointers | Easy | Completed – Slow and Fast Pointer Approach |
+| Day 33 | Linked List Cycle (LeetCode 141) | Linked List / Hash Set | Easy | Completed – Visited Set Approach |
 
 ---
 
@@ -886,6 +888,40 @@ For an even-length linked list, the algorithm returns the second middle node, as
 - Practise finding the starting point of a linked list cycle.
 - Explore the Fast and Slow Pointer technique in other problems.
 
+### Day 33 – Linked List & Cycle Detection
+
+**Problem Practised:**
+- Linked List Cycle (LeetCode 141)
+
+**Key Learnings:**
+- Understanding cycle detection in a singly linked list.
+- Using a Hash Set to track visited nodes.
+- Identifying repeated nodes during linked list traversal.
+- Understanding how a cycle causes a node to be visited again.
+- Using a current pointer to traverse linked lists.
+- Returning True when a previously visited node is encountered.
+- Returning False when traversal reaches None.
+- Achieving O(n) time complexity.
+- Understanding the space trade-off of using a Hash Set.
+
+**Approach Practised:**
+- Hash Set / Visited Nodes Approach.
+
+**Complexity Analysis:**
+- Time Complexity: O(n) – Each node is visited at most once.
+- Auxiliary Space Complexity: O(n) – The set stores visited nodes.
+
+**Important Observation:**
+
+A linked list cycle occurs when a node's `next` pointer connects to a previously visited node instead of pointing to `None`.
+
+**Next Improvements:**
+- Learn Floyd's Cycle Detection Algorithm.
+- Implement cycle detection using Slow and Fast Pointers.
+- Understand how to detect the starting node of a cycle.
+- Practise more linked list problems.
+- Explore the connection between cycle detection and the Tortoise and Hare algorithm.
+
 ---
 
 ## 🧠 Topics Covered So Far
@@ -903,11 +939,16 @@ For an even-length linked list, the algorithm returns the second middle node, as
 - Linked List Traversal
 - Linked List Reversal
 - Linked List Middle Node Detection
+- Linked List Cycle
+- Cycle Detection
 - Pointer Manipulation
 - Slow and Fast Pointers
 - Tortoise and Hare Algorithm
 - Hashing
 - Dictionaries and Sets
+- Hash Set
+- Visited Nodes
+- Repeated Node Detection
 - Frequency Counting
 - Hash Map Frequency Counting
 - Array Intersection
@@ -1032,7 +1073,7 @@ For an even-length linked list, the algorithm returns the second middle node, as
 - Practise more stack-based array problems.
 - Explore other Dynamic Programming problems.
 - Practise more linked list problems using the Slow and Fast Pointer technique.
-- Solve Linked List Cycle (LeetCode 141).
+- Learn Floyd's Cycle Detection Algorithm for Linked List Cycle.
 - Practise finding the starting point of a linked list cycle.
 - Explore more problems involving linked list traversal and pointer manipulation.
 - Maintain consistency by documenting solutions and learnings every day.
@@ -1041,14 +1082,14 @@ For an even-length linked list, the algorithm returns the second middle node, as
 
 ## 📈 Progress Overview
 
-**58 / 150 problems completed or practised**
+**59 / 150 problems completed or practised**
 
-- Easy: 35
+- Easy: 36
 - Medium: 19
 - Hard: 1
 - Unclassified: 3
 
-**Progress: 38.67%**
+**Progress: 39.33%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
