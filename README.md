@@ -26,13 +26,14 @@ My goal is not just to solve problems, but to understand the logic, develop opti
 | Topic | Progress |
 |---|---|
 | Arrays and Hashing | In Progress |
-| Two Pointers | Upcoming |
+| Two Pointers | In Progress |
+| Linked Lists | In Progress |
+| Stack and Queue | In Progress |
+| Dynamic Programming | In Progress |
+| Mathematics | In Progress |
 | Sliding Window | Upcoming |
-| Stack and Queue | Upcoming |
 | Binary Search | Upcoming |
-| Linked Lists | Upcoming |
 | Trees and Graphs | Upcoming |
-| Dynamic Programming | Upcoming |
 | SQL | Upcoming |
 
 ## 📁 Repository Structure
@@ -45,13 +46,24 @@ daily-code-journal/
 │
 ├── 01-Arrays-and-Hashing/
 │   ├── Contains-Duplicate/
-│   │   ├── solution.py
-│   │   └── explanation.md
-│   │
-│   └── Valid-Anagram/
-│       ├── solution.py
-│       └── explanation.md
+│   ├── Valid-Anagram/
+│   └── ...
+│
+├── 03-Linked-List/
+│   ├── Middle-of-the-Linked-List/
+│   ├── Linked-List-Cycle/
+│   └── ...
+│
+├── 04-Dynamic-Programming/
+│   └── Min-Cost-Climbing-Stairs/
+│
+├── 05-Stack/
+│   └── Next-Greater-Element/
+│
+└── ...
 ```
+
+Each problem folder contains its solution and explanation.
 
 ## 📝 My Approach to Every Problem
 
@@ -66,9 +78,17 @@ For every problem, I aim to document:
 7. Key learnings
 8. Possible interview follow-up questions
 
-## 📊 Progress Tracker
+## 📊 My Progress
 
-Check [progress.md](progress.md) to follow my daily coding journey.
+| Metric | Progress |
+|---|---:|
+| Days Completed | 33 |
+| Unique Problems Practised | 59 |
+| Target Problems | 150 |
+| Remaining Problems | 91 |
+| Overall Progress | 39.33% |
+
+Check [progress.md](progress.md) to follow my complete daily coding journey.
 
 ## 🌱 My Commitment
 
