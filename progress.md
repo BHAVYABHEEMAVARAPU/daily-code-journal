@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 61 |
-| Problems Remaining | 89 |
-| Overall Progress | 40.67% |
-| Easy Problems | 38 |
+| Problems Practised | 62 |
+| Problems Remaining | 88 |
+| Overall Progress | 41.33% |
+| Easy Problems | 39 |
 | Medium Problems | 19 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 35 |
+| Days Completed | 36 |
 
 ## 📅 Daily Progress
 
@@ -79,6 +79,7 @@
 | Day 33 | Linked List Cycle (LeetCode 141) | Linked List / Hash Set | Easy | Completed – Visited Set Approach |
 | Day 34 | Remove Linked List Elements (LeetCode 203) | Linked List | Easy | Completed – Dummy Node Approach |
 | Day 35 | Merge Two Sorted Lists (LeetCode 21) | Linked List | Easy | Completed – Dummy Node + Two Pointers |
+| Day 36 | Remove Duplicates from Sorted List (LeetCode 83) | Linked List | Easy | Completed – In-Place Deletion |
 
 ---
 
@@ -963,6 +964,43 @@ When a node is deleted, keep the current pointer in place. This allows the next 
 **Problem Practised:**
 - Merge Two Sorted Lists (LeetCode 21)
 
+### Day 36 – Remove Duplicates from Sorted List (LeetCode 83)
+
+**Topic:** Linked List
+
+**Difficulty:** Easy
+
+**Problem Summary:**
+Given the head of a sorted linked list, remove all duplicate elements so that each element appears only once. Return the linked list.
+
+**Approach:**
+- Since the linked list is sorted, duplicate elements appear next to each other.
+- Use a pointer `curr` to traverse the linked list.
+- Compare `curr.val` with `curr.next.val`.
+- If both values are equal, skip the duplicate node using `curr.next = curr.next.next`.
+- Otherwise, move the current pointer forward.
+- Continue until the end of the linked list.
+
+**Key Concepts Learned:**
+- Linked List Traversal
+- In-Place Deletion
+- Duplicate Detection
+- Pointer Manipulation
+
+**Complexity Analysis:**
+- **Time Complexity:** O(n) – Each node is visited at most once.
+- **Space Complexity:** O(1) – No additional data structures are used.
+
+**Key Takeaways:**
+- Sorted linked lists make duplicate detection easier because duplicates are adjacent.
+- Pointer manipulation allows deletion without creating a new linked list.
+- Do not move the current pointer immediately after deleting a duplicate, as consecutive duplicates may exist.
+
+**Next Improvements:**
+- Practise Remove Duplicates from Sorted List II (LeetCode 82).
+- Explore more linked list deletion problems.
+- Improve confidence in pointer manipulation.
+
 **Key Learnings:**
 - Understanding how to merge two sorted linked lists.
 - Using a Dummy Node to simplify the construction of the merged list.
@@ -1090,6 +1128,9 @@ When one linked list becomes empty, the remaining nodes of the other list can be
 - Monotonic Stack
 - Brute Force Array Searching
 - Nested Loop Traversal
+- Removing Duplicates from a Sorted Linked List
+- In-Place Duplicate Removal
+- Adjacent Duplicate Detection
 
 ---
 
@@ -1150,19 +1191,22 @@ When one linked list becomes empty, the remaining nodes of the other list can be
 - Practise more linked list deletion problems using a Dummy Node.
 - Explore linked list insertion and deletion at different positions.
 - Maintain consistency by documenting solutions and learnings every day.
+- Solve Remove Duplicates from Sorted List II (LeetCode 82).
+- Practise the recursive approach for merging two sorted linked lists.
+- Practise more linked list deletion and pointer manipulation problems.
 
 ---
 
 ## 📈 Progress Overview
 
-**61 / 150 problems completed or practised**
+**Total Problems Solved:** 62/150
 
-- Easy: 38
-- Medium: 19
-- Hard: 1
-- Unclassified: 3
+**Easy:** 39
+**Medium:** 19
+**Hard:** 1
+**Unclassified:** 3
 
-**Progress: 40.67%**
+**Overall Progress:** 41.33%
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
