@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 62 |
-| Problems Remaining | 88 |
-| Overall Progress | 41.33% |
-| Easy Problems | 39 |
+| Problems Practised | 63 |
+| Problems Remaining | 87 |
+| Overall Progress | 42.0% |
+| Easy Problems | 40 |
 | Medium Problems | 19 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 36 |
+| Days Completed | 37 |
 
 ## 📅 Daily Progress
 
@@ -80,6 +80,7 @@
 | Day 34 | Remove Linked List Elements (LeetCode 203) | Linked List | Easy | Completed – Dummy Node Approach |
 | Day 35 | Merge Two Sorted Lists (LeetCode 21) | Linked List | Easy | Completed – Dummy Node + Two Pointers |
 | Day 36 | Remove Duplicates from Sorted List (LeetCode 83) | Linked List | Easy | Completed – In-Place Deletion |
+| Day 37 | Intersection of Two Linked Lists (LeetCode 160) | Linked List | Easy | Completed – Two-Pointer Switching |
 
 ---
 
@@ -1028,6 +1029,37 @@ When one linked list becomes empty, the remaining nodes of the other list can be
 - Solve more linked list merging problems.
 - Continue practising linked list pointer manipulation.
 
+### Day 37 – Linked List & Two-Pointer Technique
+
+**Problem Practised:**
+- Intersection of Two Linked Lists (LeetCode 160)
+
+**Key Learnings:**
+- Understanding how two singly linked lists can intersect.
+- Identifying the intersection node using reference comparison.
+- Using two pointers to traverse both linked lists.
+- Switching each pointer to the head of the opposite linked list after reaching the end.
+- Eliminating the difference in lengths between two linked lists.
+- Understanding why both pointers meet at the intersection node or at `None` if no intersection exists.
+
+**Approach Practised:**
+- Two-Pointer Switching Approach.
+
+**Complexity Analysis:**
+- Time Complexity: O(m + n) – Both pointers traverse the two linked lists at most twice.
+- Space Complexity: O(1) – Only two pointers are used.
+
+**Important Observation:**
+
+The pointers traverse both lists by switching their starting heads when they reach the end. This makes both pointers travel an equal total distance.
+
+The comparison `curr1 != curr2` checks whether both pointers refer to the exact same node, not merely nodes with equal values.
+
+**Next Improvements:**
+- Practise more linked list intersection and pointer manipulation problems.
+- Explore cycle detection using Floyd's Tortoise and Hare algorithm.
+- Practise solving linked list problems with O(1) extra space.
+
 ## 🧠 Topics Covered So Far
 
 - Arrays
@@ -1130,7 +1162,11 @@ When one linked list becomes empty, the remaining nodes of the other list can be
 - Nested Loop Traversal
 - Removing Duplicates from a Sorted Linked List
 - In-Place Duplicate Removal
-- Adjacent Duplicate Detection
+- Adjacent Duplicate 
+- Intersection of Two Linked Lists
+- Two-Pointer Switching Technique
+- Linked List Reference Comparison
+- Handling Different Linked List Lengths
 
 ---
 
@@ -1199,14 +1235,14 @@ When one linked list becomes empty, the remaining nodes of the other list can be
 
 ## 📈 Progress Overview
 
-**Total Problems Solved:** 62/150
+**63 / 150 problems completed or practised**
 
-**Easy:** 39
-**Medium:** 19
-**Hard:** 1
-**Unclassified:** 3
+- Easy: 40
+- Medium: 19
+- Hard: 1
+- Unclassified: 3
 
-**Overall Progress:** 41.33%
+**Progress: 42%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
