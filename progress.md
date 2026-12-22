@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 63 |
-| Problems Remaining | 87 |
+| Problems Practised | 64 |
+| Problems Remaining | 86 |
 | Overall Progress | 42.0% |
-| Easy Problems | 40 |
+| Easy Problems | 41 |
 | Medium Problems | 19 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 37 |
+| Days Completed | 38 |
 
 ## 📅 Daily Progress
 
@@ -81,6 +81,7 @@
 | Day 35 | Merge Two Sorted Lists (LeetCode 21) | Linked List | Easy | Completed – Dummy Node + Two Pointers |
 | Day 36 | Remove Duplicates from Sorted List (LeetCode 83) | Linked List | Easy | Completed – In-Place Deletion |
 | Day 37 | Intersection of Two Linked Lists (LeetCode 160) | Linked List | Easy | Completed – Two-Pointer Switching |
+| Day 38 | Palindrome Linked List (LeetCode 234) | Linked List | Easy | Completed – Array/List-Based Approach |
 
 ---
 
@@ -1059,6 +1060,36 @@ The comparison `curr1 != curr2` checks whether both pointers refer to the exact 
 - Practise more linked list intersection and pointer manipulation problems.
 - Explore cycle detection using Floyd's Tortoise and Hare algorithm.
 - Practise solving linked list problems with O(1) extra space.
+### Day 38 – Linked List & Palindrome Checking
+
+**Problem Practised:**
+- Palindrome Linked List (LeetCode 234)
+
+**Key Learnings:**
+- Understanding how to check whether a singly linked list is a palindrome.
+- Traversing a linked list using a current pointer.
+- Storing linked list node values in a Python list.
+- Using list slicing to reverse a list.
+- Comparing the original list with its reversed version.
+- Understanding how to use Python list operations to simplify linked list problems.
+
+**Approach Practised:**
+- Array/List-Based Approach.
+
+**Complexity Analysis:**
+- Time Complexity: O(n) – Traversing the linked list takes O(n), and reversing and comparing the list also take O(n).
+- Space Complexity: O(n) – An additional list is used to store all node values.
+
+**Important Observation:**
+
+A palindrome reads the same forward and backward.
+
+Python list slicing `l[::-1]` creates a reversed copy of the list. Comparing `l == l[::-1]` checks whether the linked list values form a palindrome.
+
+**Next Improvements:**
+- Solve the problem using the slow and fast pointer technique.
+- Explore reversing the second half of a linked list.
+- Try solving the problem with O(1) auxiliary space.
 
 ## 🧠 Topics Covered So Far
 
@@ -1167,6 +1198,10 @@ The comparison `curr1 != curr2` checks whether both pointers refer to the exact 
 - Two-Pointer Switching Technique
 - Linked List Reference Comparison
 - Handling Different Linked List Lengths
+- Palindrome Linked List
+- Array/List-Based Linked List Processing
+- Python List Slicing and Reversal
+- Palindrome Checking
 
 ---
 
@@ -1235,14 +1270,14 @@ The comparison `curr1 != curr2` checks whether both pointers refer to the exact 
 
 ## 📈 Progress Overview
 
-**63 / 150 problems completed or practised**
+**64 / 150 problems completed or practised**
 
-- Easy: 40
+- Easy: 41
 - Medium: 19
 - Hard: 1
 - Unclassified: 3
 
-**Progress: 42%**
+**Progress: 42.67%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
