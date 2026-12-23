@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 64 |
-| Problems Remaining | 86 |
-| Overall Progress | 42.0% |
-| Easy Problems | 41 |
-| Medium Problems | 19 |
+| Problems Practised | 66 |
+| Problems Remaining | 84 |
+| Overall Progress | 44.0% |
+| Easy Problems | 42 |
+| Medium Problems | 20 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 38 |
+| Days Completed | 39 |
 
 ## 📅 Daily Progress
 
@@ -82,6 +82,8 @@
 | Day 36 | Remove Duplicates from Sorted List (LeetCode 83) | Linked List | Easy | Completed – In-Place Deletion |
 | Day 37 | Intersection of Two Linked Lists (LeetCode 160) | Linked List | Easy | Completed – Two-Pointer Switching |
 | Day 38 | Palindrome Linked List (LeetCode 234) | Linked List | Easy | Completed – Array/List-Based Approach |
+| Day 39 | Find Target Indices After Sorting Array (LeetCode 2089) | Arrays | Easy | Completed – Sorting and Linear Search |
+| Day 39 | Majority Element II (LeetCode 229) | Arrays and Hashing | Medium | Completed – Hash Map Frequency Counting |
 
 ---
 
@@ -1090,6 +1092,49 @@ Python list slicing `l[::-1]` creates a reversed copy of the list. Comparing `l 
 - Solve the problem using the slow and fast pointer technique.
 - Explore reversing the second half of a linked list.
 - Try solving the problem with O(1) auxiliary space.
+### Day 39 – Arrays, Sorting and Frequency Counting
+
+**Problems Practised:**
+- Find Target Indices After Sorting Array (LeetCode 2089)
+- Majority Element II (LeetCode 229)
+
+**Problem 1: Find Target Indices After Sorting Array**
+
+**Approach:** Sorting and Linear Search
+
+**Key Learnings:**
+- Sorting an array using Python's `sorted()` function.
+- Traversing a sorted array using a loop.
+- Finding all indices where the element equals the target.
+- Storing matching indices in a result list.
+
+**Complexity Analysis:**
+- Time Complexity: O(n log n) – Sorting takes O(n log n), followed by linear traversal.
+- Auxiliary Space Complexity: O(n) – A sorted copy of the array is created.
+
+**Problem 2: Majority Element II**
+
+**Approach:** Hash Map / Frequency Counting
+
+**Key Learnings:**
+- Counting element frequencies using a dictionary.
+- Using `freq.get(num, 0) + 1` to update frequencies.
+- Finding elements that appear more than n/3 times.
+- Avoiding duplicate elements in the result list.
+- Understanding frequency-based array problems.
+
+**Complexity Analysis:**
+- Time Complexity: O(n) – Building the frequency dictionary and checking elements take linear time.
+- Space Complexity: O(n) – The frequency dictionary stores element counts.
+
+**Important Observation:**
+
+For Majority Element II, there can be at most two elements appearing more than n/3 times.
+
+**Next Improvements:**
+- Explore binary search for finding target indices after sorting.
+- Learn the Boyer-Moore Voting Algorithm for Majority Element II.
+- Practise more frequency-counting and array problems.
 
 ## 🧠 Topics Covered So Far
 
@@ -1202,6 +1247,11 @@ Python list slicing `l[::-1]` creates a reversed copy of the list. Comparing `l 
 - Array/List-Based Linked List Processing
 - Python List Slicing and Reversal
 - Palindrome Checking
+- Sorting and Searching in Arrays
+- Finding Target Indices
+- Hash Map Frequency Counting
+- Majority Element II
+- Boyer-Moore Voting Algorithm (To Explore)
 
 ---
 
@@ -1270,14 +1320,14 @@ Python list slicing `l[::-1]` creates a reversed copy of the list. Comparing `l 
 
 ## 📈 Progress Overview
 
-**64 / 150 problems completed or practised**
+**66 / 150 problems completed or practised**
 
-- Easy: 41
-- Medium: 19
+- Easy: 42
+- Medium: 20
 - Hard: 1
 - Unclassified: 3
 
-**Progress: 42.67%**
+**Progress: 44%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
