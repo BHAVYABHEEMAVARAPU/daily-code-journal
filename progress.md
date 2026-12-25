@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 68 |
-| Problems Remaining | 82 |
-| Overall Progress | 45.33% |
-| Easy Problems | 43 |
+| Problems Practised | 69 |
+| Problems Remaining | 81 |
+| Overall Progress | 46% |
+| Easy Problems | 44 |
 | Medium Problems | 21 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 40 |
+| Days Completed | 41 |
 
 ## 📅 Daily Progress
 
@@ -86,6 +86,7 @@
 | Day 39 | Majority Element II (LeetCode 229) | Arrays and Hashing | Medium | Completed – Hash Map Frequency Counting |
 | Day 40 | Max Consecutive Ones (LeetCode 485) | Arrays | Easy | Revisited – Linear Traversal and Consecutive Counting |
 | Day 40 | Bulb Switcher (LeetCode 319) | Math | Medium | Completed – Mathematical / Square Root Approach |
+| Day 41 | Delete Node in a Linked List (LeetCode 237) | Linked List | Easy | Completed – Node Value Replacement and Pointer Update |
 
 ---
 
@@ -753,7 +754,21 @@ The number of bulbs left on after `n` rounds equals the number of perfect square
 - Revisit Max Consecutive Ones with variations such as allowing one zero to be flipped.
 - Explore the Boyer-Moore Voting Algorithm and optimized linked-list techniques from earlier problems.
 
----
+### Day 41 – Linked List Node Deletion
+
+**Problem Practised:**
+- Delete Node in a Linked List (LeetCode 237)
+
+**Key Learnings:**
+- Deleting a node when only the target node is provided.
+- Understanding why the previous node is unavailable in this problem.
+- Copying the next node's value into the current node.
+- Updating the current node's `next` pointer to skip the next node.
+- Performing in-place linked list modification.
+
+**Approach Practised:**
+- Node Value Replacement and Pointer Update.
+
 
 ## 🧠 Topics Covered So Far
 
@@ -898,14 +913,14 @@ The number of bulbs left on after `n` rounds equals the number of perfect square
 
 ## 📈 Progress Overview
 
-**68 / 150 problems practised**
+**69 / 150 problems practised**
 
-- Easy: 43
+- Easy: 44
 - Medium: 21
 - Hard: 1
 - Unclassified: 3
 
-**Progress: 45.33%**
+**Progress: 46%**
 
 The goal is not just to complete problems, but to understand the logic, practise different approaches, analyse time and space complexity, and gradually improve problem-solving skills.
 
