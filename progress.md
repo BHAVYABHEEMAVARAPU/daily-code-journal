@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 70 |
-| Problems Remaining | 80 |
-| Overall Progress | 46.67% |
-| Easy Problems | 45 |
+| Problems Practised | 71 |
+| Problems Remaining | 79 |
+| Overall Progress | 47.33% |
+| Easy Problems | 46 |
 | Medium Problems | 21 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 42 |
+| Days Completed | 43 |
 
 ## 📅 Daily Problems Solved
 
@@ -88,20 +88,21 @@
 | Day 40 | Bulb Switcher (LeetCode 319) | Math | Medium |
 | Day 41 | Delete Node in a Linked List (LeetCode 237) | Linked List | Easy |
 | Day 42 | Set Mismatch (LeetCode 645) | Arrays & Hashing | Easy |
+| Day 43 | First Unique Character in a String (LeetCode 387) | Strings & Hashing | Easy |
 
 ---
 
 ## 📈 Progress Overview
 
-**70 / 150 Problems Practised**
+**71 / 150 Problems Practised**
 
-- Easy: 45
+- Easy: 46
 - Medium: 21
 - Hard: 1
 - Unclassified: 3
 
-**Overall Progress: 46.67%**
+**Overall Progress: 47.33%**
 
-**Remaining: 80 Problems**
+**Remaining: 79 Problems**
 
 *Documenting the journey one problem at a time.* 💜
