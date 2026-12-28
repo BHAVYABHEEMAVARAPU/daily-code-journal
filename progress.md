@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 71 |
-| Problems Remaining | 79 |
-| Overall Progress | 47.33% |
-| Easy Problems | 46 |
+| Problems Practised | 72 |
+| Problems Remaining | 78 |
+| Overall Progress | 48% |
+| Easy Problems | 47 |
 | Medium Problems | 21 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 43 |
+| Days Completed | 44 |
 
 ## 📅 Daily Problems Solved
 
@@ -89,20 +89,21 @@
 | Day 41 | Delete Node in a Linked List (LeetCode 237) | Linked List | Easy |
 | Day 42 | Set Mismatch (LeetCode 645) | Arrays & Hashing | Easy |
 | Day 43 | First Unique Character in a String (LeetCode 387) | Strings & Hashing | Easy |
+| Day 44 | Fibonacci Number | Dynamic Programming | Easy |
 
 ---
 
 ## 📈 Progress Overview
 
-**71 / 150 Problems Practised**
+**72 / 150 Problems Practised**
 
-- Easy: 46
+- Easy: 47
 - Medium: 21
 - Hard: 1
 - Unclassified: 3
 
-**Overall Progress: 47.33%**
+**Overall Progress: 48%**
 
-**Remaining: 79 Problems**
+**Remaining: 78 Problems**
 
 *Documenting the journey one problem at a time.* 💜
