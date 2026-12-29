@@ -91,7 +91,7 @@ For every problem, I aim to document:
 | Metric | Progress |
 |---|---:|
 | Days Completed | 45 |
-| Unique Problems Practised | 71 |
+| Unique Problems Practised | 73 |
 | Target Problems | 150 |
 | Remaining Problems | 77 |
 | Overall Progress | 48.67% |
