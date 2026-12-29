@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 72 |
-| Problems Remaining | 78 |
-| Overall Progress | 48% |
-| Easy Problems | 47 |
+| Problems Practised | 73 |
+| Problems Remaining | 77 |
+| Overall Progress | 48.67% |
+| Easy Problems | 48 |
 | Medium Problems | 21 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 44 |
+| Days Completed | 45 |
 
 ## 📅 Daily Problems Solved
 
@@ -90,20 +90,21 @@
 | Day 42 | Set Mismatch (LeetCode 645) | Arrays & Hashing | Easy |
 | Day 43 | First Unique Character in a String (LeetCode 387) | Strings & Hashing | Easy |
 | Day 44 | Fibonacci Number | Dynamic Programming | Easy |
+| Day 45 | Valid Perfect Square (LeetCode 367) | Math | Easy |
 
 ---
 
 ## 📈 Progress Overview
 
-**72 / 150 Problems Practised**
+**73 / 150 Problems Practised**
 
-- Easy: 47
+- Easy: 48
 - Medium: 21
 - Hard: 1
 - Unclassified: 3
 
-**Overall Progress: 48%**
+**Overall Progress: 48.67%**
 
-**Remaining: 78 Problems**
+**Remaining: 77 Problems**
 
 *Documenting the journey one problem at a time.* 💜
