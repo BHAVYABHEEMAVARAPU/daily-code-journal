@@ -90,11 +90,11 @@ For every problem, I aim to document:
 
 | Metric | Progress |
 |---|---:|
-| Days Completed | 46 |
-| Unique Problems Practised | 74 |
+| Days Completed | 47 |
+| Unique Problems Practised | 75 |
 | Target Problems | 150 |
-| Remaining Problems | 76 |
-| Overall Progress | 49.33% |
+| Remaining Problems | 75 |
+| Overall Progress | 50% |
 
 Check [progress.md](progress.md) to follow my complete daily coding journey and problem-solving progress.
 
