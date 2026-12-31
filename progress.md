@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 74 |
-| Problems Remaining | 76 |
-| Overall Progress | 49.33% |
-| Easy Problems | 49 |
+| Problems Practised | 75 |
+| Problems Remaining | 75 |
+| Overall Progress | 50.00% |
+| Easy Problems | 50 |
 | Medium Problems | 21 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 46 |
+| Days Completed | 47 |
 
 ## 📅 Daily Problems Solved
 
@@ -92,20 +92,21 @@
 | Day 44 | Fibonacci Number | Dynamic Programming | Easy |
 | Day 45 | Valid Perfect Square (LeetCode 367) | Math | Easy |
 | Day 46 | Kth Distinct String in an Array (LeetCode 2053) | Arrays & Hashing | Easy |
+| Day 47 | Find Center of Star Graph (LeetCode 1791) | Graphs | Easy |
 
 ---
 
 ## 📈 Progress Overview
 
-**74 / 150 Problems Practised**
+**75 / 150 Problems Practised**
 
-- Easy: 49
+- Easy: 50
 - Medium: 21
 - Hard: 1
 - Unclassified: 3
 
-**Overall Progress: 49.33%**
+**Overall Progress: 50.00%**
 
-**Remaining: 76 Problems**
+**Remaining: 75 Problems**
 
 *Documenting the journey one problem at a time.* 💜
