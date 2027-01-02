@@ -5,14 +5,14 @@
 | Metric | Count |
 |---|---:|
 | Target Problems | 150 |
-| Problems Practised | 76 |
-| Problems Remaining | 74 |
-| Overall Progress | 50.67% |
-| Easy Problems | 50 |
+| Problems Practised | 78 |
+| Problems Remaining | 72 |
+| Overall Progress | 52.00% |
+| Easy Problems | 52 |
 | Medium Problems | 22 |
 | Hard Problems | 1 |
 | Unclassified Problems | 3 |
-| Days Completed | 48 |
+| Days Completed | 49 |
 
 ## 📅 Daily Problems Solved
 
@@ -94,20 +94,22 @@
 | Day 46 | Kth Distinct String in an Array (LeetCode 2053) | Arrays & Hashing | Easy |
 | Day 47 | Find Center of Star Graph (LeetCode 1791) | Graphs | Easy |
 | Day 48 | Linked List Cycle II (LeetCode 142) | Linked List / Hash Set | Medium |
+| Day 49 | Power of Four (LeetCode 342) | Math / Bit Manipulation | Easy |
+| Day 49 | Implement Power (GeeksforGeeks) | Math / Iteration | Easy |
 
 ---
 
 ## 📈 Progress Overview
 
-**76 / 150 Problems Practised**
+**78 / 150 Problems Practised**
 
-- Easy: 50
+- Easy: 52
 - Medium: 22
 - Hard: 1
 - Unclassified: 3
 
-**Overall Progress: 50.67%**
+**Overall Progress: 52.00%**
 
-**Remaining: 74 Problems**
+**Remaining: 72 Problems**
 
 *Documenting the journey one problem at a time.* 💜
